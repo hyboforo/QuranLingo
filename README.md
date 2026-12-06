@@ -37,6 +37,19 @@ Expo; set `EXPO_PUBLIC_API_URL` to use another.
 
 With no SMTP server configured (`SMTP_HOST` unset), password-reset codes are written to the API's log.
 
+## Audio
+
+Clips go through `tools/audio` (record, import, review): see [tools/audio/README.md](tools/audio/README.md). Until
+real recordings are made, a synthetic placeholder voice stands in. docker-compose turns it on
+(`QURANLINGO_AUDIO_PLACEHOLDERS=true`); it is off by default, so it never plays in production, and the app labels it
+wherever it plays.
+
+To make an account a reviewer (roles are given in the database, and apply from the next sign-in):
+
+```bash
+psql -h localhost -p 5434 -U quranlingo quranlingo -c "update app_user set role = 'REVIEWER' where email = 'teacher@example.com'"
+```
+
 ## Tests
 
 ```bash

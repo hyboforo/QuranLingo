@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { advance, answer, currentStep, grade, HEARTS, isFinished, isPair, isRightOrder, mistakesIn, outOfHearts, progressOf, rightAnswerText, startRun } from '../src/lib/lessonQueue';
+import { advance, answer, currentStep, grade, HEARTS, upcomingClips, isFinished, isPair, isRightOrder, mistakesIn, outOfHearts, progressOf, rightAnswerText, startRun } from '../src/lib/lessonQueue';
 import type { Exercise, Option } from '../src/lib/types';
 
 const opt = (id: string, extra: Partial<Option> = {}): Option => ({ id, label: null, arabic: null, correct: false, matchKey: null, ...extra });
@@ -64,4 +64,21 @@ test('the right answer is written out after a wrong one', () => {
   assert.equal(rightAnswerText(choice), 'Alif');
   assert.equal(rightAnswerText(order), 'ا  ب  ت');
   assert.equal(rightAnswerText(teach), null);
+});
+
+test('judging yourself honestly costs no heart, but the exercise still comes back', () => {
+  const repeat: Exercise = { id: 'r', type: 'LISTEN_REPEAT', prompt: {}, explanation: null, skills: [], options: [], audio: { code: 'letter:ba', url: '/media/audio/b.mp3', durationMs: 900, placeholder: true } };
+  let run = startRun([repeat]);
+  run = advance(answer(run, repeat, { knewIt: false }, false));
+  assert.equal(run.hearts, HEARTS);
+  assert.equal(currentStep(run)?.id, 'r');
+  assert.equal(grade(repeat, { knewIt: true }), true);
+});
+
+test('the next clips are fetched ahead', () => {
+  const clip = (id: string) => ({ code: id, url: `/media/audio/${id}.mp3`, durationMs: 1000, placeholder: false });
+  const listen = (id: string): Exercise => ({ ...choice, id, type: 'LISTEN_SELECT', audio: clip(id) });
+  const run = startRun([teach, listen('a'), choice, listen('b'), listen('c'), listen('d')]);
+  assert.deepEqual(upcomingClips(run), ['/media/audio/a.mp3', '/media/audio/b.mp3']);
+  assert.deepEqual(upcomingClips(advance(advance(run))), ['/media/audio/b.mp3', '/media/audio/c.mp3', '/media/audio/d.mp3']);
 });

@@ -2,6 +2,8 @@ package com.quranlingo.curriculum
 
 import com.fasterxml.jackson.databind.JsonNode
 import com.fasterxml.jackson.databind.ObjectMapper
+import com.quranlingo.audio.AudioCatalog
+import com.quranlingo.audio.AudioView
 import com.quranlingo.learning.OptionRow
 import com.quranlingo.shared.ApiException
 import com.quranlingo.shared.CurrentUser
@@ -57,6 +59,8 @@ data class ExerciseView(
     val explanation: String?,
     val skills: List<String>,
     val options: List<OptionView>,
+    /** The clip the prompt plays, when one may be played; listening exercises without one are left out. */
+    val audio: AudioView? = null,
 )
 
 data class LessonView(
@@ -91,7 +95,7 @@ data class ProgressRow(val timesCompleted: Int, val bestAccuracy: Double, val la
  * and each one after opens when the one before it is finished.
  */
 @Service
-class Curriculum(private val jdbc: JdbcTemplate, private val json: ObjectMapper) {
+class Curriculum(private val jdbc: JdbcTemplate, private val json: ObjectMapper, private val audio: AudioCatalog) {
 
     fun courses(): List<CourseSummary> = jdbc.query(
         "select slug, title, description from course where published order by position",
@@ -205,7 +209,7 @@ class Curriculum(private val jdbc: JdbcTemplate, private val json: ObjectMapper)
             { rs, _ -> rs.getObject(1, UUID::class.java) to OptionView(rs.getString(2), rs.getString(4), rs.getString(5), rs.getBoolean(6), rs.getString(7)) },
             ids,
         ).groupBy({ it.first }, { it.second })
-        return jdbc.query(
+        val rows = jdbc.query(
             """
             select e.lesson_id, e.id, e.type, e.prompt::text, e.explanation, e.skills
             from exercise e where e.lesson_id = any(?) and not e.retired order by e.lesson_id, e.position
@@ -218,7 +222,13 @@ class Curriculum(private val jdbc: JdbcTemplate, private val json: ObjectMapper)
                 )
             },
             ids,
-        ).groupBy({ it.first }, { it.second })
+        )
+        val clips = audio.playable(rows.mapNotNull { (_, e) -> e.prompt["audio"]?.asText() }.toSet())
+        return rows
+            .map { (lessonId, e) -> lessonId to e.copy(audio = e.prompt["audio"]?.asText()?.let(clips::get)) }
+            // A listening exercise is only fair with its clip: until it may be played, the lesson goes without it.
+            .filter { (_, e) -> e.type !in NEEDS_AUDIO || e.audio != null }
+            .groupBy({ it.first }, { it.second })
     }
 
     /** The answer key the grader needs: each exercise's type, skills and options. */
@@ -238,6 +248,10 @@ class Curriculum(private val jdbc: JdbcTemplate, private val json: ObjectMapper)
             },
             ids,
         ).toMap()
+    }
+
+    companion object {
+        val NEEDS_AUDIO = setOf("LISTEN_SELECT", "LISTEN_REPEAT")
     }
 
     private data class UnitRow(val id: UUID, val slug: String, val position: Int, val title: String, val description: String?, val phase: Int)

@@ -120,6 +120,8 @@ const teach = (l) => ({
     body: l.soundDescription,
     forms: l.forms,
     note: l.connectsToNext ? null : `${l.name} never joins to the letter after it.`,
+    // The clip of the letter's name. Optional here: the card shows a play button only once the clip can be played.
+    audio: `letter:${l.code}`,
   },
   skills: [`letter:${l.code}`],
   options: [],
@@ -173,6 +175,42 @@ const arrange = (key, codes) => ({
   options: shuffle(codes.map((c, i) => ({ arabic: byCode[c].letter, matchKey: String(i) }))),
 });
 
+// Listening exercises have their own seeded shuffle, so adding them left every earlier exercise exactly as it was.
+const shuffleAudio = (() => {
+  const random = rng(3);
+  return (items) => {
+    const out = [...items];
+    for (let i = out.length - 1; i > 0; i--) {
+      const j = Math.floor(random() * (i + 1));
+      [out[i], out[j]] = [out[j], out[i]];
+    }
+    return out;
+  };
+})();
+
+/**
+ * Hear a letter's name and pick the letter. It needs its clip: until the clip is approved (or, locally, a placeholder
+ * is allowed), the server leaves the exercise out of the lesson.
+ */
+const listenQuestion = (l, pool) => ({
+  key: `listen-${l.code}`,
+  type: 'LISTEN_SELECT',
+  prompt: { instruction: 'Which letter did you hear?', audio: `letter:${l.code}` },
+  explanation: `That was ${l.name} (${l.nameArabic}): ${l.letter}.`,
+  skills: [`letter:${l.code}`],
+  options: shuffleAudio([l.code, ...shuffleAudio(pool.filter((c) => c !== l.code)).slice(0, 3)]).map((c) => ({ arabic: byCode[c].letter, correct: c === l.code })),
+});
+
+/** Hear the letter, say it, compare: the learner judges it, since no app can fairly grade recitation. */
+const repeatAfter = (l) => ({
+  key: `repeat-${l.code}`,
+  type: 'LISTEN_REPEAT',
+  prompt: { instruction: 'Listen, then say it yourself', arabic: l.letter, audio: `letter:${l.code}` },
+  explanation: `${l.name} sounds like ${l.hint}.`,
+  skills: [`letter:${l.code}`],
+  options: [],
+});
+
 function lookAlikeTip(code) {
   const tips = {
     ba: ' One dot below.', ta: ' Two dots above.', tha: ' Three dots above.', nun: ' One dot above, in a deeper bowl.', ya: ' Two dots below.',
@@ -195,6 +233,9 @@ function letterLesson(position, slug, title, codes, seen) {
   steps.push(matchPairs('match', codes.slice(0, 4)));
   const review = shuffle(seen).slice(0, 2);
   steps.push(...review.map((c) => ({ ...findQuestion(byCode[c], pool), key: `review-${c}` })));
+  // Listening comes last, so these steps can be left out (no clip yet) without moving any other step.
+  const heard = shuffleAudio(letters).slice(0, 2);
+  steps.push(...heard.map((l) => listenQuestion(l, pool)), repeatAfter(heard[0]));
   return {
     slug,
     position,

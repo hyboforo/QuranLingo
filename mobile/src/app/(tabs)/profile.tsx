@@ -99,6 +99,9 @@ export default function ProfileScreen() {
         {p.timeZone !== deviceTimeZone() ? <Button label={`Use this phone's (${deviceTimeZone()})`} kind="secondary" onPress={() => save({ timeZone: deviceTimeZone() })} /> : null}
       </Card>
 
+      {p.role === 'ADMIN' || p.role === 'REVIEWER' ? (
+        <Button label="Review audio" kind="secondary" icon="headphones" onPress={() => router.push('/review-audio')} style={{ marginTop: space.md }} />
+      ) : null}
       <Button label="Sign out" kind="secondary" icon="log-out" onPress={() => void signOut()} style={{ marginTop: space.md }} />
       <DeleteAccount />
       <Small style={{ textAlign: 'center', marginTop: space.xl }}>QuranLingo 0.1 · Phase 1 · API {api.baseUrl}</Small>

@@ -80,8 +80,12 @@ export type Prompt = {
   note?: string | null;
   direction?: 'rtl' | 'ltr';
   forms?: { isolated: string; initial: string; medial: string; final: string };
+  /** The code of the clip this prompt plays; the clip itself, when it may be played, is Exercise.audio. */
+  audio?: string;
 };
-export type Exercise = { id: string; type: ExerciseType; prompt: Prompt; explanation: string | null; skills: string[]; options: Option[] };
+/** A clip the API says may be played. A placeholder is a stand-in voice and is always labelled as one. */
+export type AudioClip = { code: string; url: string; durationMs: number | null; placeholder: boolean };
+export type Exercise = { id: string; type: ExerciseType; prompt: Prompt; explanation: string | null; skills: string[]; options: Option[]; audio?: AudioClip | null };
 
 export type Lesson = {
   id: string;
@@ -149,3 +153,18 @@ export type Answer =
   | { order: string[] }
   | { knewIt: boolean };
 export type Attempt = { exerciseId: string; answer: Answer };
+
+export type ReviewStatus = 'IN_REVIEW' | 'APPROVED' | 'CHANGES_REQUESTED';
+export type ReviewClip = {
+  code: string;
+  kind: string;
+  url: string;
+  spokenText: string | null;
+  reciter: string | null;
+  license: string;
+  source: string | null;
+  durationMs: number | null;
+  placeholder: boolean;
+  reviewStatus: ReviewStatus;
+  lastReview: { reviewer: string; qualification: string | null; notes: string | null; status: ReviewStatus; at: string } | null;
+};

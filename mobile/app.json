@@ -21,6 +21,7 @@
     "plugins": [
       "expo-router",
       "expo-secure-store",
+      ["expo-audio", { "microphonePermission": "QuranLingo uses the microphone so you can record yourself saying a letter and compare it with the recording. Recordings stay on your device." }],
       ["expo-font", { "fonts": ["./assets/fonts/Amiri-Regular.ttf", "./assets/fonts/Amiri-Bold.ttf"] }]
     ],
     "experiments": {

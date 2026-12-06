@@ -1,12 +1,13 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import * as Haptics from 'expo-haptics';
 import { colours, radius, space } from '@/lib/theme';
-import { advance, answer, currentStep, grade, HEARTS, isFinished, newCompletionId, outOfHearts, progressOf, rightAnswerText, startRun, type LessonRun } from '@/lib/lessonQueue';
+import { advance, answer, currentStep, grade, HEARTS, isFinished, newCompletionId, outOfHearts, progressOf, rightAnswerText, selfJudged, startRun, upcomingClips, type LessonRun } from '@/lib/lessonQueue';
 import { useComplete } from '@/lib/queries';
 import type { Answer, CompletionResult, Exercise } from '@/lib/types';
 import { errorMessage } from '@/lib/api';
+import { prefetchClips } from '@/lib/audio';
 import { Bar, Body, Button, Feather, Heading, Small, Title } from './ui';
 import { ExerciseView } from './exercises';
 import { CompletionSummary } from './CompletionSummary';
@@ -37,6 +38,10 @@ export function LessonPlayer({ exercises, submitPath, onExit, onNext, note }: {
   const complete = useComplete(submitPath);
 
   const step = currentStep(run);
+
+  // Fetch the next few clips while this step is on screen, so the next one plays at once (and offline later).
+  const clips = upcomingClips(run).join(' ');
+  useEffect(() => prefetchClips(clips.split(' ')), [clips]);
 
   const submit = (finished: LessonRun) => {
     completion.current ??= { id: newCompletionId(), at: new Date().toISOString() };
@@ -142,7 +147,11 @@ export function LessonPlayer({ exercises, submitPath, onExit, onNext, note }: {
             <View style={[styles.sheetHead]}>
               <Feather name={checked.correct ? 'check-circle' : 'refresh-ccw'} size={26} color={checked.correct ? colours.right : colours.wrong} />
               <Text style={[styles.sheetTitle, { color: checked.correct ? colours.right : colours.wrong }]}>
-                {checked.correct ? pick(['Well done!', 'Excellent!', 'That’s right!', 'Māshāʾ Allāh, correct!'], run.attempts.length) : 'Not quite'}
+                {checked.correct
+                  ? pick(['Well done!', 'Excellent!', 'That’s right!', 'Māshāʾ Allāh, correct!'], run.attempts.length)
+                  : selfJudged(step)
+                    ? 'Keep practising'
+                    : 'Not quite'}
               </Text>
             </View>
             {!checked.correct && right ? (
@@ -151,7 +160,11 @@ export function LessonPlayer({ exercises, submitPath, onExit, onNext, note }: {
               </Text>
             ) : null}
             {step.explanation ? <Text style={styles.sheetLine}>{step.explanation}</Text> : null}
-            {!checked.correct ? <Text style={styles.sheetSmall}>This one will come back before the end, so you can try it again.</Text> : null}
+            {!checked.correct ? (
+              <Text style={styles.sheetSmall}>
+                {selfJudged(step) ? 'No heart lost for being honest. It will come back before the end.' : 'This one will come back before the end, so you can try it again.'}
+              </Text>
+            ) : null}
             <Button label="Continue" kind={checked.correct ? 'primary' : 'secondary'} onPress={next} style={{ marginTop: space.md }} />
           </View>
         </View>

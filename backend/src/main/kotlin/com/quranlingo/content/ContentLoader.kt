@@ -38,16 +38,9 @@ class ContentLoader(private val jdbc: JdbcTemplate, private val json: ObjectMapp
     }
 
     fun load(pack: JsonNode) {
-        val sources = pack["sources"].associate { s ->
-            s.text("code") to jdbc.queryForObject(
-                """
-                insert into content_source (code, title, url, license, notes) values (?, ?, ?, ?, ?)
-                on conflict (code) do update set title = excluded.title, url = excluded.url, license = excluded.license, notes = excluded.notes
-                returning id
-                """.trimIndent(),
-                UUID::class.java, s.text("code"), s.text("title"), s.textOrNull("url"), s.textOrNull("license"), s.textOrNull("notes"),
-            )!!
-        }
+        val sources = loadSources(pack)
+        // An audio pack (written by tools/audio/import.mjs) holds clips only.
+        if (pack.has("audio")) return loadAudio(pack["audio"], sources)
 
         val course = pack["course"]
         val courseId = jdbc.queryForObject(
@@ -105,6 +98,45 @@ class ContentLoader(private val jdbc: JdbcTemplate, private val json: ObjectMapp
                 """.trimIndent(),
                 a.text("code"), a.text("title"), a.text("description"), a.text("icon"), a.text("criteriaType"), a["threshold"].asInt(),
                 a.textOrNull("criteriaRef"), a["position"].asInt(),
+            )
+        }
+    }
+
+    private fun loadSources(pack: JsonNode): Map<String, UUID> = (pack["sources"] ?: json.createArrayNode()).associate { s ->
+        s.text("code") to jdbc.queryForObject(
+            """
+            insert into content_source (code, title, url, license, notes) values (?, ?, ?, ?, ?)
+            on conflict (code) do update set title = excluded.title, url = excluded.url, license = excluded.license, notes = excluded.notes
+            returning id
+            """.trimIndent(),
+            UUID::class.java, s.text("code"), s.text("title"), s.textOrNull("url"), s.textOrNull("license"), s.textOrNull("notes"),
+        )!!
+    }
+
+    /**
+     * Clips, keyed by code. A clip whose file changed (a new recording) goes back to review; one that is the same file
+     * keeps its review. A placeholder is always IN_REVIEW, can never be approved, and never replaces a real recording.
+     */
+    private fun loadAudio(clips: JsonNode, sources: Map<String, UUID>) {
+        clips.forEach { c ->
+            val placeholder = c["placeholder"]?.asBoolean() ?: false
+            jdbc.update(
+                """
+                insert into audio_asset (code, kind, storage_key, mime_type, duration_ms, reciter, license, source_id, sha256, size_bytes,
+                    spoken_text, placeholder, review_status)
+                values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'IN_REVIEW')
+                on conflict (code) do update set kind = excluded.kind, storage_key = excluded.storage_key, mime_type = excluded.mime_type,
+                    duration_ms = excluded.duration_ms, reciter = excluded.reciter, license = excluded.license, source_id = excluded.source_id,
+                    sha256 = excluded.sha256, size_bytes = excluded.size_bytes, spoken_text = excluded.spoken_text, placeholder = excluded.placeholder,
+                    review_status = case when audio_asset.sha256 is not distinct from excluded.sha256 and not excluded.placeholder
+                                         then audio_asset.review_status else 'IN_REVIEW' end,
+                    updated_at = now()
+                -- A placeholder never replaces a real recording, whichever pack loads first.
+                where not (excluded.placeholder and not audio_asset.placeholder)
+                """.trimIndent(),
+                c.text("code"), c.text("kind"), c.text("storageKey"), c.textOrNull("mimeType") ?: "audio/mpeg", c["durationMs"]?.asInt(),
+                c.textOrNull("reciter"), c.text("license"), c.textOrNull("source")?.let { sources[it] ?: error("Audio pack: unknown source '$it'") },
+                c.text("sha256"), c["sizeBytes"]?.asInt(), c.textOrNull("text"), placeholder,
             )
         }
     }

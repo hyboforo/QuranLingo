@@ -7,11 +7,13 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { Loading } from '@/components/ui';
 import { SessionProvider, useSession } from '@/lib/session';
 import { colours } from '@/lib/theme';
+import { configureAudio } from '@/lib/audio';
 
 const queries = new QueryClient({ defaultOptions: { queries: { staleTime: 30_000, retry: 1 } } });
 
 // React Native has no window focus: refresh when the app comes back to the front, so yesterday's streak isn't shown today.
 if (Platform.OS !== 'web') AppState.addEventListener('change', (status) => focusManager.setFocused(status === 'active'));
+void configureAudio(false);
 
 export default function RootLayout() {
   const [fontsLoaded, fontError] = useFonts({
@@ -43,6 +45,7 @@ function Routes() {
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="lesson/[id]" options={{ gestureEnabled: false, animation: 'slide_from_bottom' }} />
         <Stack.Screen name="practice-session" options={{ gestureEnabled: false, animation: 'slide_from_bottom' }} />
+        <Stack.Screen name="review-audio" options={{ headerShown: true, title: 'Review audio', headerTintColor: colours.emerald, headerStyle: { backgroundColor: colours.cream }, headerShadowVisible: false }} />
       </Stack.Protected>
     </Stack>
   );

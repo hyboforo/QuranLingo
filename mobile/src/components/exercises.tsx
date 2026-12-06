@@ -4,6 +4,8 @@ import { colours, radius, space } from '@/lib/theme';
 import { isPair } from '@/lib/lessonQueue';
 import type { Answer, Exercise, Option } from '@/lib/types';
 import { Arabic, Body, Feather, Small, tap } from './ui';
+import { AudioPlayButton } from './AudioPlayButton';
+import { ListenRepeat } from './ListenRepeat';
 
 /**
  * One component per exercise type. Each reports the learner's answer as it changes ([onChange]), or null while it isn't
@@ -15,6 +17,8 @@ export function ExerciseView(props: Props) {
   switch (props.exercise.type) {
     case 'TEACH':
       return <Teach exercise={props.exercise} />;
+    case 'LISTEN_REPEAT':
+      return <ListenRepeat {...props} />;
     case 'MULTIPLE_CHOICE':
     case 'LISTEN_SELECT':
     case 'FILL_MISSING':
@@ -40,6 +44,11 @@ export function Teach({ exercise }: { exercise: Exercise }) {
         <Arabic size={110} colour={colours.emerald}>
           {p.arabic}
         </Arabic>
+        {exercise.audio ? (
+          <View style={{ marginBottom: space.md }}>
+            <AudioPlayButton clip={exercise.audio} autoPlay size="small" label={`Hear ${p.title?.replace(/^Meet /, '') ?? 'the letter'}`} />
+          </View>
+        ) : null}
       </View>
       {p.subtitle ? <Body style={styles.subtitle}>{p.subtitle}</Body> : null}
       {p.body ? <Body muted style={{ textAlign: 'center', marginBottom: space.lg }}>{p.body}</Body> : null}
@@ -77,6 +86,11 @@ export function MultipleChoice({ exercise, onChange, locked, checked }: Props) {
   return (
     <View>
       <Instruction exercise={exercise} />
+      {exercise.audio && exercise.type === 'LISTEN_SELECT' ? (
+        <View style={[styles.promptCard, { paddingVertical: space.xl }]}>
+          <AudioPlayButton clip={exercise.audio} autoPlay label="Play the sound again" />
+        </View>
+      ) : null}
       {exercise.prompt.arabic ? (
         <View style={styles.promptCard}>
           <Arabic size={exercise.prompt.arabic.length > 3 ? 48 : 84}>{exercise.prompt.arabic}</Arabic>

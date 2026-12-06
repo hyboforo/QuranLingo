@@ -94,7 +94,10 @@ class SecurityConfig(private val properties: SecurityProperties, private val obj
                     "/api/auth/forgot-password", "/api/auth/reset-password").permitAll()
                 it.requestMatchers("/actuator/health", "/actuator/health/**").permitAll()
                 it.requestMatchers("/v3/api-docs", "/v3/api-docs/**", "/swagger-ui.html", "/swagger-ui/**").permitAll()
+                // Clips are public files named by their hash: the lesson that points at one is what needs signing in.
+                it.requestMatchers(HttpMethod.GET, "/media/audio/**").permitAll()
                 it.requestMatchers("/api/admin/**").hasRole("ADMIN")
+                it.requestMatchers("/api/review/**").hasAnyRole("ADMIN", "REVIEWER")
                 it.requestMatchers("/api/**").authenticated()
                 it.anyRequest().denyAll()
             }

@@ -39,6 +39,12 @@ quranlingo:
     from: ${QURANLINGO_EMAIL_FROM:QuranLingo <no-reply@quranlingo.local>}
   content:
     load-on-start: ${QURANLINGO_LOAD_CONTENT:true}
+  audio:
+    # The clips the import tool writes (tools/audio). In production, sync them to a bucket and set the base URL.
+    dir: ${QURANLINGO_AUDIO_DIR:../media/audio}
+    base-url: ${QURANLINGO_AUDIO_BASE_URL:}
+    # The stand-in voice, for building and testing until real recordings are approved. Never on in production.
+    allow-placeholders: ${QURANLINGO_AUDIO_PLACEHOLDERS:false}
 
 management:
   health:

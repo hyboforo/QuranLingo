@@ -29,12 +29,23 @@ export const isFinished = (run: LessonRun) => run.position >= run.queue.length;
 export const outOfHearts = (run: LessonRun) => run.hearts <= 0;
 export const progressOf = (run: LessonRun) => (run.total === 0 ? 1 : run.done.size / run.total);
 
-/** Records an answer to the current exercise; a wrong one comes back at the end of the queue. */
+/**
+ * Records an answer to the current exercise; a wrong one comes back at the end of the queue. A wrong answer costs a
+ * heart, except where the learner judged themselves ("I need more practice"): honesty mustn't be punished.
+ */
 export function answer(run: LessonRun, exercise: Exercise, given: Answer, correct: boolean): LessonRun {
   const attempts = [...run.attempts, { exerciseId: exercise.id, answer: given }];
   if (correct) return { ...run, attempts, done: new Set(run.done).add(exercise.id) };
-  return { ...run, attempts, hearts: run.hearts - 1, queue: [...run.queue, exercise] };
+  const cost = selfJudged(exercise) ? 0 : 1;
+  return { ...run, attempts, hearts: run.hearts - cost, queue: [...run.queue, exercise] };
 }
+
+/** Exercises the learner marks themselves, because no app can fairly grade them. */
+export const selfJudged = (exercise: Exercise) => exercise.type === 'LISTEN_REPEAT' || exercise.type === 'FLASHCARD';
+
+/** The clips the next few steps will play, to fetch ahead of time. */
+export const upcomingClips = (run: LessonRun, ahead = 3) =>
+  run.queue.slice(run.position, run.position + ahead + 1).map((e) => e.audio?.url).filter((u): u is string => !!u);
 
 export const advance = (run: LessonRun): LessonRun => ({ ...run, position: run.position + 1 });
 

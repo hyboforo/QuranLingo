@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { api } from './api';
-import type { Achievement, Attempt, CompletionResult, Home, LearningPath, Lesson, PracticeSession, Profile, Progress } from './types';
+import type { ReviewClip, ReviewStatus, Achievement, Attempt, CompletionResult, Home, LearningPath, Lesson, PracticeSession, Profile, Progress } from './types';
 
 export const COURSE = 'quran-reading';
 
@@ -49,5 +49,18 @@ export function useUpdateProfile() {
       void queries.invalidateQueries({ queryKey: keys.home });
       void queries.invalidateQueries({ queryKey: keys.progress });
     },
+  });
+}
+
+/** The audio review queue, for reviewers and admins. */
+export const useReviewClips = (status: ReviewStatus | null) =>
+  useQuery({ queryKey: ['review-audio', status], queryFn: () => api.get<ReviewClip[]>(`/api/review/audio${status ? `?status=${status}` : ''}`) });
+
+export function useReviewClip() {
+  const queries = useQueryClient();
+  return useMutation({
+    mutationFn: ({ code, ...body }: { code: string; status: 'APPROVED' | 'CHANGES_REQUESTED'; qualification?: string; notes?: string }) =>
+      api.post<ReviewClip>(`/api/review/audio/${encodeURIComponent(code)}`, body),
+    onSuccess: () => void queries.invalidateQueries({ queryKey: ['review-audio'] }),
   });
 }

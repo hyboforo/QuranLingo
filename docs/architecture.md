@@ -71,6 +71,27 @@ All endpoints are under `/api`, with errors returned as RFC 7807 problem JSON ca
 
 `/api/admin/**` is reserved for the CMS and needs the `ADMIN` role.
 
+## Audio
+
+Clips are recorded, imported with `tools/audio/import.mjs` (trimmed, loudness-normalised, 64 kbps mono MP3, named
+by content hash), and described in `content/audio-*.json`, which loads into `audio_asset` as `IN_REVIEW`. A reviewer
+approves each one in the app (`/api/review/audio`, roles `REVIEWER` or `ADMIN`), and every decision is kept in
+`content_review` and `admin_audit`. A clip whose file changes goes back to review.
+
+Lessons name clips by code in the exercise prompt (`"audio": "letter:ba"`). The API attaches a clip only when it
+may be played, and leaves out listening exercises (`LISTEN_SELECT`, `LISTEN_REPEAT`) whose clip may not, so a lesson
+is always complete without them. Files are served at `/media/audio/` locally, or from `QURANLINGO_AUDIO_BASE_URL`
+(a bucket or CDN) in production, as immutable.
+
+Until a reader records the real clips, a synthetic placeholder voice (`tools/audio/make-placeholders.mjs`) stands in.
+It plays only where `quranlingo.audio.allow-placeholders` is on, is labelled in the app, can't be approved (a
+database constraint), and never replaces a real recording.
+
+In the app, clips play on new letters and listening questions, with a slower replay, through the silent switch. The
+next few clips are fetched ahead and kept on the phone, so lessons work offline once played. "Listen and repeat" lets
+the learner record themselves and compare. The recording stays on the device, and the learner judges it: answering
+"I need more practice" brings the step back without costing a heart.
+
 ## Mobile app (`mobile/`)
 
 Expo SDK 57 with expo-router and TanStack Query. The refresh token is kept in the Keychain or Keystore (local storage
@@ -81,6 +102,7 @@ on the web), and the access token only in memory. Arabic is set in Amiri (SIL OF
 (tabs)        Learn · Practice · Quran · Progress · Profile
 lesson/[id]   the lesson player
 practice-session
+review-audio  reviewers: listen, approve or ask again
 ```
 
 The lesson player (`components/LessonPlayer.tsx`) and its rules (`lib/lessonQueue.ts`, tested with `node --test`) give
@@ -106,6 +128,6 @@ Units 2 to 9 already appear on the path as coming, so the shape of the course is
 ## Phases
 
 1. **Foundation (done):** schema, API, accounts, the learning path, Unit 1, the exercise engine, XP, streaks, goals, challenges, achievements, practice and progress.
-2. **Reading:** Units 2 to 5, and audio for letters and vowels from a licensed source, enabling `LISTEN_SELECT` and `LISTEN_REPEAT`. Also push reminders using the saved reminder settings.
+2. **Reading:** Units 2 to 5, with real recordings of letters and vowels through the audio pipeline (built; placeholder voice until recorded). Also push reminders using the saved reminder settings.
 3. **The Quran:** verified Quran text (e.g. the Tanzil Uthmani text, under its licence), translations with attribution, and licensed recitations. Adds the Quran tab's reader and Units 6 to 9: tajweed, vocabulary, surahs and fluency. Also pronunciation practice: recording and playback, with honest comparison rather than automatic grading.
 4. **Memorisation and administration:** memorisation tracking with revision schedules, and the admin CMS for content, reviews, audio and the audit log.

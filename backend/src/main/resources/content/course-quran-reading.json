@@ -583,7 +583,8 @@
                 "medial": "ـا",
                 "final": "ـا"
               },
-              "note": "Alif never joins to the letter after it."
+              "note": "Alif never joins to the letter after it.",
+              "audio": "letter:alif"
             },
             "skills": [
               "letter:alif"
@@ -636,7 +637,8 @@
                 "medial": "ـبـ",
                 "final": "ـب"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:ba"
             },
             "skills": [
               "letter:ba"
@@ -689,7 +691,8 @@
                 "medial": "ـتـ",
                 "final": "ـت"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:ta"
             },
             "skills": [
               "letter:ta"
@@ -742,7 +745,8 @@
                 "medial": "ـثـ",
                 "final": "ـث"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:tha"
             },
             "skills": [
               "letter:tha"
@@ -980,6 +984,83 @@
               }
             ],
             "position": 14
+          },
+          {
+            "key": "listen-ba",
+            "type": "LISTEN_SELECT",
+            "prompt": {
+              "instruction": "Which letter did you hear?",
+              "audio": "letter:ba"
+            },
+            "explanation": "That was Bā (باء): ب.",
+            "skills": [
+              "letter:ba"
+            ],
+            "options": [
+              {
+                "arabic": "ت",
+                "correct": false
+              },
+              {
+                "arabic": "ب",
+                "correct": true
+              },
+              {
+                "arabic": "ا",
+                "correct": false
+              },
+              {
+                "arabic": "ث",
+                "correct": false
+              }
+            ],
+            "position": 15
+          },
+          {
+            "key": "listen-tha",
+            "type": "LISTEN_SELECT",
+            "prompt": {
+              "instruction": "Which letter did you hear?",
+              "audio": "letter:tha"
+            },
+            "explanation": "That was Thā (ثاء): ث.",
+            "skills": [
+              "letter:tha"
+            ],
+            "options": [
+              {
+                "arabic": "ب",
+                "correct": false
+              },
+              {
+                "arabic": "ت",
+                "correct": false
+              },
+              {
+                "arabic": "ا",
+                "correct": false
+              },
+              {
+                "arabic": "ث",
+                "correct": true
+              }
+            ],
+            "position": 16
+          },
+          {
+            "key": "repeat-ba",
+            "type": "LISTEN_REPEAT",
+            "prompt": {
+              "instruction": "Listen, then say it yourself",
+              "arabic": "ب",
+              "audio": "letter:ba"
+            },
+            "explanation": "Bā sounds like \"b\", as in \"bed\".",
+            "skills": [
+              "letter:ba"
+            ],
+            "options": [],
+            "position": 17
           }
         ],
         "source": "arabic-alphabet-standard"
@@ -1007,7 +1088,8 @@
                 "medial": "ـجـ",
                 "final": "ـج"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:jim"
             },
             "skills": [
               "letter:jim"
@@ -1060,7 +1142,8 @@
                 "medial": "ـحـ",
                 "final": "ـح"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:ha_heavy"
             },
             "skills": [
               "letter:ha_heavy"
@@ -1113,7 +1196,8 @@
                 "medial": "ـخـ",
                 "final": "ـخ"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:kha"
             },
             "skills": [
               "letter:kha"
@@ -1402,6 +1486,83 @@
               }
             ],
             "position": 14
+          },
+          {
+            "key": "listen-jim",
+            "type": "LISTEN_SELECT",
+            "prompt": {
+              "instruction": "Which letter did you hear?",
+              "audio": "letter:jim"
+            },
+            "explanation": "That was Jīm (جيم): ج.",
+            "skills": [
+              "letter:jim"
+            ],
+            "options": [
+              {
+                "arabic": "ج",
+                "correct": true
+              },
+              {
+                "arabic": "ث",
+                "correct": false
+              },
+              {
+                "arabic": "ا",
+                "correct": false
+              },
+              {
+                "arabic": "ح",
+                "correct": false
+              }
+            ],
+            "position": 15
+          },
+          {
+            "key": "listen-kha",
+            "type": "LISTEN_SELECT",
+            "prompt": {
+              "instruction": "Which letter did you hear?",
+              "audio": "letter:kha"
+            },
+            "explanation": "That was Khā (خاء): خ.",
+            "skills": [
+              "letter:kha"
+            ],
+            "options": [
+              {
+                "arabic": "ت",
+                "correct": false
+              },
+              {
+                "arabic": "خ",
+                "correct": true
+              },
+              {
+                "arabic": "ث",
+                "correct": false
+              },
+              {
+                "arabic": "ح",
+                "correct": false
+              }
+            ],
+            "position": 16
+          },
+          {
+            "key": "repeat-jim",
+            "type": "LISTEN_REPEAT",
+            "prompt": {
+              "instruction": "Listen, then say it yourself",
+              "arabic": "ج",
+              "audio": "letter:jim"
+            },
+            "explanation": "Jīm sounds like \"j\", as in \"jam\".",
+            "skills": [
+              "letter:jim"
+            ],
+            "options": [],
+            "position": 17
           }
         ],
         "source": "arabic-alphabet-standard"
@@ -1429,7 +1590,8 @@
                 "medial": "ـد",
                 "final": "ـد"
               },
-              "note": "Dāl never joins to the letter after it."
+              "note": "Dāl never joins to the letter after it.",
+              "audio": "letter:dal"
             },
             "skills": [
               "letter:dal"
@@ -1482,7 +1644,8 @@
                 "medial": "ـذ",
                 "final": "ـذ"
               },
-              "note": "Dhāl never joins to the letter after it."
+              "note": "Dhāl never joins to the letter after it.",
+              "audio": "letter:dhal"
             },
             "skills": [
               "letter:dhal"
@@ -1535,7 +1698,8 @@
                 "medial": "ـر",
                 "final": "ـر"
               },
-              "note": "Rā never joins to the letter after it."
+              "note": "Rā never joins to the letter after it.",
+              "audio": "letter:ra"
             },
             "skills": [
               "letter:ra"
@@ -1588,7 +1752,8 @@
                 "medial": "ـز",
                 "final": "ـز"
               },
-              "note": "Zāy never joins to the letter after it."
+              "note": "Zāy never joins to the letter after it.",
+              "audio": "letter:zay"
             },
             "skills": [
               "letter:zay"
@@ -1886,6 +2051,83 @@
               }
             ],
             "position": 16
+          },
+          {
+            "key": "listen-zay",
+            "type": "LISTEN_SELECT",
+            "prompt": {
+              "instruction": "Which letter did you hear?",
+              "audio": "letter:zay"
+            },
+            "explanation": "That was Zāy (زاي): ز.",
+            "skills": [
+              "letter:zay"
+            ],
+            "options": [
+              {
+                "arabic": "ز",
+                "correct": true
+              },
+              {
+                "arabic": "ر",
+                "correct": false
+              },
+              {
+                "arabic": "ب",
+                "correct": false
+              },
+              {
+                "arabic": "ح",
+                "correct": false
+              }
+            ],
+            "position": 17
+          },
+          {
+            "key": "listen-dal",
+            "type": "LISTEN_SELECT",
+            "prompt": {
+              "instruction": "Which letter did you hear?",
+              "audio": "letter:dal"
+            },
+            "explanation": "That was Dāl (دال): د.",
+            "skills": [
+              "letter:dal"
+            ],
+            "options": [
+              {
+                "arabic": "د",
+                "correct": true
+              },
+              {
+                "arabic": "ب",
+                "correct": false
+              },
+              {
+                "arabic": "ا",
+                "correct": false
+              },
+              {
+                "arabic": "خ",
+                "correct": false
+              }
+            ],
+            "position": 18
+          },
+          {
+            "key": "repeat-zay",
+            "type": "LISTEN_REPEAT",
+            "prompt": {
+              "instruction": "Listen, then say it yourself",
+              "arabic": "ز",
+              "audio": "letter:zay"
+            },
+            "explanation": "Zāy sounds like \"z\", as in \"zoo\".",
+            "skills": [
+              "letter:zay"
+            ],
+            "options": [],
+            "position": 19
           }
         ],
         "source": "arabic-alphabet-standard"
@@ -1913,7 +2155,8 @@
                 "medial": "ـسـ",
                 "final": "ـس"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:sin"
             },
             "skills": [
               "letter:sin"
@@ -1966,7 +2209,8 @@
                 "medial": "ـشـ",
                 "final": "ـش"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:shin"
             },
             "skills": [
               "letter:shin"
@@ -2019,7 +2263,8 @@
                 "medial": "ـصـ",
                 "final": "ـص"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:sad"
             },
             "skills": [
               "letter:sad"
@@ -2072,7 +2317,8 @@
                 "medial": "ـضـ",
                 "final": "ـض"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:dad"
             },
             "skills": [
               "letter:dad"
@@ -2370,6 +2616,83 @@
               }
             ],
             "position": 16
+          },
+          {
+            "key": "listen-sin",
+            "type": "LISTEN_SELECT",
+            "prompt": {
+              "instruction": "Which letter did you hear?",
+              "audio": "letter:sin"
+            },
+            "explanation": "That was Sīn (سين): س.",
+            "skills": [
+              "letter:sin"
+            ],
+            "options": [
+              {
+                "arabic": "ز",
+                "correct": false
+              },
+              {
+                "arabic": "خ",
+                "correct": false
+              },
+              {
+                "arabic": "س",
+                "correct": true
+              },
+              {
+                "arabic": "ص",
+                "correct": false
+              }
+            ],
+            "position": 17
+          },
+          {
+            "key": "listen-shin",
+            "type": "LISTEN_SELECT",
+            "prompt": {
+              "instruction": "Which letter did you hear?",
+              "audio": "letter:shin"
+            },
+            "explanation": "That was Shīn (شين): ش.",
+            "skills": [
+              "letter:shin"
+            ],
+            "options": [
+              {
+                "arabic": "ش",
+                "correct": true
+              },
+              {
+                "arabic": "ز",
+                "correct": false
+              },
+              {
+                "arabic": "ذ",
+                "correct": false
+              },
+              {
+                "arabic": "ت",
+                "correct": false
+              }
+            ],
+            "position": 18
+          },
+          {
+            "key": "repeat-sin",
+            "type": "LISTEN_REPEAT",
+            "prompt": {
+              "instruction": "Listen, then say it yourself",
+              "arabic": "س",
+              "audio": "letter:sin"
+            },
+            "explanation": "Sīn sounds like \"s\", as in \"sun\".",
+            "skills": [
+              "letter:sin"
+            ],
+            "options": [],
+            "position": 19
           }
         ],
         "source": "arabic-alphabet-standard"
@@ -2397,7 +2720,8 @@
                 "medial": "ـطـ",
                 "final": "ـط"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:ta_heavy"
             },
             "skills": [
               "letter:ta_heavy"
@@ -2450,7 +2774,8 @@
                 "medial": "ـظـ",
                 "final": "ـظ"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:dha_heavy"
             },
             "skills": [
               "letter:dha_heavy"
@@ -2503,7 +2828,8 @@
                 "medial": "ـعـ",
                 "final": "ـع"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:ayn"
             },
             "skills": [
               "letter:ayn"
@@ -2556,7 +2882,8 @@
                 "medial": "ـغـ",
                 "final": "ـغ"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:ghayn"
             },
             "skills": [
               "letter:ghayn"
@@ -2854,6 +3181,83 @@
               }
             ],
             "position": 16
+          },
+          {
+            "key": "listen-ta_heavy",
+            "type": "LISTEN_SELECT",
+            "prompt": {
+              "instruction": "Which letter did you hear?",
+              "audio": "letter:ta_heavy"
+            },
+            "explanation": "That was Ṭā (طاء): ط.",
+            "skills": [
+              "letter:ta_heavy"
+            ],
+            "options": [
+              {
+                "arabic": "ظ",
+                "correct": false
+              },
+              {
+                "arabic": "ج",
+                "correct": false
+              },
+              {
+                "arabic": "ط",
+                "correct": true
+              },
+              {
+                "arabic": "ب",
+                "correct": false
+              }
+            ],
+            "position": 17
+          },
+          {
+            "key": "listen-ayn",
+            "type": "LISTEN_SELECT",
+            "prompt": {
+              "instruction": "Which letter did you hear?",
+              "audio": "letter:ayn"
+            },
+            "explanation": "That was ʿAyn (عين): ع.",
+            "skills": [
+              "letter:ayn"
+            ],
+            "options": [
+              {
+                "arabic": "د",
+                "correct": false
+              },
+              {
+                "arabic": "ا",
+                "correct": false
+              },
+              {
+                "arabic": "ض",
+                "correct": false
+              },
+              {
+                "arabic": "ع",
+                "correct": true
+              }
+            ],
+            "position": 18
+          },
+          {
+            "key": "repeat-ta_heavy",
+            "type": "LISTEN_REPEAT",
+            "prompt": {
+              "instruction": "Listen, then say it yourself",
+              "arabic": "ط",
+              "audio": "letter:ta_heavy"
+            },
+            "explanation": "Ṭā sounds like a heavy \"t\".",
+            "skills": [
+              "letter:ta_heavy"
+            ],
+            "options": [],
+            "position": 19
           }
         ],
         "source": "arabic-alphabet-standard"
@@ -2881,7 +3285,8 @@
                 "medial": "ـفـ",
                 "final": "ـف"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:fa"
             },
             "skills": [
               "letter:fa"
@@ -2934,7 +3339,8 @@
                 "medial": "ـقـ",
                 "final": "ـق"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:qaf"
             },
             "skills": [
               "letter:qaf"
@@ -2987,7 +3393,8 @@
                 "medial": "ـكـ",
                 "final": "ـك"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:kaf"
             },
             "skills": [
               "letter:kaf"
@@ -3040,7 +3447,8 @@
                 "medial": "ـلـ",
                 "final": "ـل"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:lam"
             },
             "skills": [
               "letter:lam"
@@ -3338,6 +3746,83 @@
               }
             ],
             "position": 16
+          },
+          {
+            "key": "listen-kaf",
+            "type": "LISTEN_SELECT",
+            "prompt": {
+              "instruction": "Which letter did you hear?",
+              "audio": "letter:kaf"
+            },
+            "explanation": "That was Kāf (كاف): ك.",
+            "skills": [
+              "letter:kaf"
+            ],
+            "options": [
+              {
+                "arabic": "ط",
+                "correct": false
+              },
+              {
+                "arabic": "ظ",
+                "correct": false
+              },
+              {
+                "arabic": "ك",
+                "correct": true
+              },
+              {
+                "arabic": "ث",
+                "correct": false
+              }
+            ],
+            "position": 17
+          },
+          {
+            "key": "listen-fa",
+            "type": "LISTEN_SELECT",
+            "prompt": {
+              "instruction": "Which letter did you hear?",
+              "audio": "letter:fa"
+            },
+            "explanation": "That was Fā (فاء): ف.",
+            "skills": [
+              "letter:fa"
+            ],
+            "options": [
+              {
+                "arabic": "س",
+                "correct": false
+              },
+              {
+                "arabic": "ض",
+                "correct": false
+              },
+              {
+                "arabic": "ف",
+                "correct": true
+              },
+              {
+                "arabic": "ح",
+                "correct": false
+              }
+            ],
+            "position": 18
+          },
+          {
+            "key": "repeat-kaf",
+            "type": "LISTEN_REPEAT",
+            "prompt": {
+              "instruction": "Listen, then say it yourself",
+              "arabic": "ك",
+              "audio": "letter:kaf"
+            },
+            "explanation": "Kāf sounds like \"k\", as in \"kite\".",
+            "skills": [
+              "letter:kaf"
+            ],
+            "options": [],
+            "position": 19
           }
         ],
         "source": "arabic-alphabet-standard"
@@ -3365,7 +3850,8 @@
                 "medial": "ـمـ",
                 "final": "ـم"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:mim"
             },
             "skills": [
               "letter:mim"
@@ -3418,7 +3904,8 @@
                 "medial": "ـنـ",
                 "final": "ـن"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:nun"
             },
             "skills": [
               "letter:nun"
@@ -3471,7 +3958,8 @@
                 "medial": "ـهـ",
                 "final": "ـه"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:ha"
             },
             "skills": [
               "letter:ha"
@@ -3524,7 +4012,8 @@
                 "medial": "ـو",
                 "final": "ـو"
               },
-              "note": "Wāw never joins to the letter after it."
+              "note": "Wāw never joins to the letter after it.",
+              "audio": "letter:waw"
             },
             "skills": [
               "letter:waw"
@@ -3577,7 +4066,8 @@
                 "medial": "ـيـ",
                 "final": "ـي"
               },
-              "note": null
+              "note": null,
+              "audio": "letter:ya"
             },
             "skills": [
               "letter:ya"
@@ -3845,6 +4335,83 @@
               }
             ],
             "position": 17
+          },
+          {
+            "key": "listen-ya",
+            "type": "LISTEN_SELECT",
+            "prompt": {
+              "instruction": "Which letter did you hear?",
+              "audio": "letter:ya"
+            },
+            "explanation": "That was Yā (ياء): ي.",
+            "skills": [
+              "letter:ya"
+            ],
+            "options": [
+              {
+                "arabic": "ظ",
+                "correct": false
+              },
+              {
+                "arabic": "ي",
+                "correct": true
+              },
+              {
+                "arabic": "م",
+                "correct": false
+              },
+              {
+                "arabic": "ا",
+                "correct": false
+              }
+            ],
+            "position": 18
+          },
+          {
+            "key": "listen-waw",
+            "type": "LISTEN_SELECT",
+            "prompt": {
+              "instruction": "Which letter did you hear?",
+              "audio": "letter:waw"
+            },
+            "explanation": "That was Wāw (واو): و.",
+            "skills": [
+              "letter:waw"
+            ],
+            "options": [
+              {
+                "arabic": "س",
+                "correct": false
+              },
+              {
+                "arabic": "ف",
+                "correct": false
+              },
+              {
+                "arabic": "و",
+                "correct": true
+              },
+              {
+                "arabic": "ك",
+                "correct": false
+              }
+            ],
+            "position": 19
+          },
+          {
+            "key": "repeat-ya",
+            "type": "LISTEN_REPEAT",
+            "prompt": {
+              "instruction": "Listen, then say it yourself",
+              "arabic": "ي",
+              "audio": "letter:ya"
+            },
+            "explanation": "Yā sounds like \"y\", as in \"yes\".",
+            "skills": [
+              "letter:ya"
+            ],
+            "options": [],
+            "position": 20
           }
         ],
         "source": "arabic-alphabet-standard"
