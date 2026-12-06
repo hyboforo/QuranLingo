@@ -33,12 +33,18 @@ quranlingo:
   security:
     # At least 32 bytes. The default only works locally: docker-compose and production set QURANLINGO_JWT_SECRET.
     jwt-secret: ${QURANLINGO_JWT_SECRET:local-development-secret-change-me-0123456789}
+    # Comma-separated browser origins for the Expo web build; patterns such as http://localhost:* are allowed.
+    cors-origins: ${QURANLINGO_CORS_ORIGINS:http://localhost:*,http://127.0.0.1:*}
   mail:
     from: ${QURANLINGO_EMAIL_FROM:QuranLingo <no-reply@quranlingo.local>}
   content:
     load-on-start: ${QURANLINGO_LOAD_CONTENT:true}
 
 management:
+  health:
+    # A mail server being down must not take the API out of the load balancer: sign-in and lessons still work.
+    mail:
+      enabled: false
   endpoints:
     web:
       exposure:

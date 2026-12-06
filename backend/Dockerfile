@@ -11,5 +11,4 @@ WORKDIR /app
 COPY --from=build /src/target/quranlingo-api-*.jar app.jar
 USER quranlingo
 EXPOSE 8080
-HEALTHCHECK --interval=15s --timeout=3s --start-period=40s CMD wget -qO- http://localhost:8080/actuator/health/readiness || exit 1
 ENTRYPOINT ["java", "-XX:MaxRAMPercentage=75", "-jar", "app.jar"]

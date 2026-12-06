@@ -24,6 +24,8 @@ import org.springframework.security.oauth2.jwt.NimbusJwtDecoder
 import org.springframework.security.oauth2.jwt.NimbusJwtEncoder
 import org.springframework.security.oauth2.server.resource.authentication.JwtAuthenticationConverter
 import org.springframework.security.web.SecurityFilterChain
+import org.springframework.web.cors.CorsConfiguration
+import org.springframework.web.cors.UrlBasedCorsConfigurationSource
 import org.springframework.security.web.header.writers.ReferrerPolicyHeaderWriter
 import java.time.Clock
 import java.time.Duration
@@ -36,6 +38,8 @@ data class SecurityProperties(
     val refreshTokenTtl: Duration = Duration.ofDays(30),
     val maxFailedLogins: Int = 5,
     val lockoutDuration: Duration = Duration.ofMinutes(15),
+    /** Web origins allowed to call the API from a browser (the Expo web build). Phones don't need CORS. */
+    val corsOrigins: List<String> = emptyList(),
 ) {
     init {
         require(jwtSecret.toByteArray().size >= 32) { "quranlingo.security.jwt-secret must be at least 32 bytes" }
@@ -62,6 +66,15 @@ class SecurityConfig(private val properties: SecurityProperties, private val obj
         setJwtValidator(JwtValidators.createDefaultWithIssuer(TokenService.ISSUER))
     }
 
+    private fun corsSource() = UrlBasedCorsConfigurationSource().apply {
+        registerCorsConfiguration("/api/**", CorsConfiguration().apply {
+            allowedOriginPatterns = properties.corsOrigins
+            allowedMethods = listOf("GET", "POST", "PATCH", "DELETE", "OPTIONS")
+            allowedHeaders = listOf("Authorization", "Content-Type", "Accept")
+            maxAge = 3600
+        })
+    }
+
     @Bean
     fun securityFilterChain(http: HttpSecurity): SecurityFilterChain {
         val roles = JwtAuthenticationConverter().apply {
@@ -70,6 +83,7 @@ class SecurityConfig(private val properties: SecurityProperties, private val obj
         http
             // Bearer tokens only, no cookies: there is no ambient credential for a forged request to ride on.
             .csrf { it.disable() }
+            .cors { it.configurationSource(corsSource()) }
             .sessionManagement { it.sessionCreationPolicy(SessionCreationPolicy.STATELESS) }
             .headers { h ->
                 h.referrerPolicy { it.policy(ReferrerPolicyHeaderWriter.ReferrerPolicy.NO_REFERRER) }

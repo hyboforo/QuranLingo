@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "QuranLingo",
+    "slug": "quranlingo",
+    "scheme": "quranlingo",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FBF6EC",
+    "ios": {
+      "bundleIdentifier": "com.quranlingo.app",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.quranlingo.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      ["expo-font", { "fonts": ["./assets/fonts/Amiri-Regular.ttf", "./assets/fonts/Amiri-Bold.ttf"] }]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

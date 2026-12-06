@@ -27,7 +27,7 @@ import kotlin.test.assertTrue
 
 /**
  * A learner's journey through the real API and a real Postgres: what the app does, end to end. Needs the database
- * named by DB_URL (default: localhost:5434/quranlingo_test, as CI and the README set up).
+ * named by TEST_DB_URL (default: localhost:5434/quranlingo_test, as CI and the README set up).
  */
 @SpringBootTest(
     properties = [
