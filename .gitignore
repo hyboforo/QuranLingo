@@ -1,0 +1,14 @@
+# Backend
+backend/target/
+# Mobile
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/expo-env.d.ts
+# Local secrets and editor files
+.env
+*.log
+.DS_Store
+.idea/
+.vscode/

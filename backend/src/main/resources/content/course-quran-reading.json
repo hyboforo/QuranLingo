@@ -1,0 +1,4379 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "code": "arabic-alphabet-standard",
+      "title": "The standard Arabic alphabet (hijāʾī order), with plain-English sound guides for beginners",
+      "url": null,
+      "license": "Original QuranLingo teaching content",
+      "notes": "Letter names, order, forms and joining rules are standard. Sound descriptions are approximations, awaiting review by a qualified Quran teacher."
+    }
+  ],
+  "course": {
+    "slug": "quran-reading",
+    "title": "Learn to read the Quran",
+    "description": "From the first letter of the alphabet to reading and memorising short surahs.",
+    "position": 1
+  },
+  "units": [
+    {
+      "slug": "arabic-alphabet",
+      "position": 1,
+      "title": "The Arabic alphabet",
+      "description": "All 28 letters: their names, their shapes and their sounds.",
+      "phase": 1
+    },
+    {
+      "slug": "letter-shapes",
+      "position": 2,
+      "title": "Letter shapes and connections",
+      "description": "How each letter changes shape at the start, middle and end of a word, and which letters never join.",
+      "phase": 2
+    },
+    {
+      "slug": "vowels",
+      "position": 3,
+      "title": "Arabic vowels",
+      "description": "Fatḥa, kasra, ḍamma, sukūn, tanwīn, shadda and madd.",
+      "phase": 2
+    },
+    {
+      "slug": "reading-words",
+      "position": 4,
+      "title": "Reading Arabic words",
+      "description": "Blending letters and vowels into syllables and words.",
+      "phase": 2
+    },
+    {
+      "slug": "quranic-reading",
+      "position": 5,
+      "title": "Quranic reading",
+      "description": "Reading words, phrases and short verses in the Quranic script.",
+      "phase": 2
+    },
+    {
+      "slug": "tajweed",
+      "position": 6,
+      "title": "Tajweed fundamentals",
+      "description": "An introduction to the rules of recitation, with audio, approved by qualified teachers.",
+      "phase": 3
+    },
+    {
+      "slug": "vocabulary",
+      "position": 7,
+      "title": "Quranic vocabulary",
+      "description": "The most common words in the Quran and what they mean.",
+      "phase": 3
+    },
+    {
+      "slug": "surahs",
+      "position": 8,
+      "title": "Surah learning",
+      "description": "Short surahs, verse by verse: reading, meaning and memorisation.",
+      "phase": 3
+    },
+    {
+      "slug": "fluency",
+      "position": 9,
+      "title": "Reading fluency",
+      "description": "Longer passages, moving from audio support to reading on your own.",
+      "phase": 3
+    }
+  ],
+  "letters": [
+    {
+      "code": "alif",
+      "position": 1,
+      "letter": "ا",
+      "nameArabic": "ألف",
+      "name": "Alif",
+      "transliteration": "ā",
+      "soundDescription": "Alif carries a long \"aa\" sound, as in \"father\". It is also the seat of the hamza, a short catch in the throat, which later lessons cover.",
+      "connectsToNext": false,
+      "forms": {
+        "isolated": "ا",
+        "initial": "ا",
+        "medial": "ـا",
+        "final": "ـا"
+      },
+      "hint": "long \"aa\", as in \"father\""
+    },
+    {
+      "code": "ba",
+      "position": 2,
+      "letter": "ب",
+      "nameArabic": "باء",
+      "name": "Bā",
+      "transliteration": "b",
+      "soundDescription": "Like the \"b\" in \"bed\".",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ب",
+        "initial": "بـ",
+        "medial": "ـبـ",
+        "final": "ـب"
+      },
+      "hint": "\"b\", as in \"bed\""
+    },
+    {
+      "code": "ta",
+      "position": 3,
+      "letter": "ت",
+      "nameArabic": "تاء",
+      "name": "Tā",
+      "transliteration": "t",
+      "soundDescription": "Like the \"t\" in \"tea\", but lighter: the tip of the tongue touches the back of the top front teeth.",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ت",
+        "initial": "تـ",
+        "medial": "ـتـ",
+        "final": "ـت"
+      },
+      "hint": "\"t\", as in \"tea\""
+    },
+    {
+      "code": "tha",
+      "position": 4,
+      "letter": "ث",
+      "nameArabic": "ثاء",
+      "name": "Thā",
+      "transliteration": "th",
+      "soundDescription": "Like the \"th\" in \"think\": the tip of the tongue between the teeth, with no voice.",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ث",
+        "initial": "ثـ",
+        "medial": "ـثـ",
+        "final": "ـث"
+      },
+      "hint": "\"th\", as in \"think\""
+    },
+    {
+      "code": "jim",
+      "position": 5,
+      "letter": "ج",
+      "nameArabic": "جيم",
+      "name": "Jīm",
+      "transliteration": "j",
+      "soundDescription": "Like the \"j\" in \"jam\".",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ج",
+        "initial": "جـ",
+        "medial": "ـجـ",
+        "final": "ـج"
+      },
+      "hint": "\"j\", as in \"jam\""
+    },
+    {
+      "code": "ha_heavy",
+      "position": 6,
+      "letter": "ح",
+      "nameArabic": "حاء",
+      "name": "Ḥā",
+      "transliteration": "ḥ",
+      "soundDescription": "A strong, breathy \"h\" made in the middle of the throat. English has no equivalent: it is stronger than the \"h\" in \"house\". Listen to a teacher to learn it well.",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ح",
+        "initial": "حـ",
+        "medial": "ـحـ",
+        "final": "ـح"
+      },
+      "hint": "a breathy \"h\" from the throat"
+    },
+    {
+      "code": "kha",
+      "position": 7,
+      "letter": "خ",
+      "nameArabic": "خاء",
+      "name": "Khā",
+      "transliteration": "kh",
+      "soundDescription": "A rough sound from the top of the throat, like the \"ch\" in the Scottish \"loch\".",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "خ",
+        "initial": "خـ",
+        "medial": "ـخـ",
+        "final": "ـخ"
+      },
+      "hint": "\"ch\", as in Scottish \"loch\""
+    },
+    {
+      "code": "dal",
+      "position": 8,
+      "letter": "د",
+      "nameArabic": "دال",
+      "name": "Dāl",
+      "transliteration": "d",
+      "soundDescription": "Like the \"d\" in \"door\".",
+      "connectsToNext": false,
+      "forms": {
+        "isolated": "د",
+        "initial": "د",
+        "medial": "ـد",
+        "final": "ـد"
+      },
+      "hint": "\"d\", as in \"door\""
+    },
+    {
+      "code": "dhal",
+      "position": 9,
+      "letter": "ذ",
+      "nameArabic": "ذال",
+      "name": "Dhāl",
+      "transliteration": "dh",
+      "soundDescription": "Like the \"th\" in \"this\": the tip of the tongue between the teeth, with voice.",
+      "connectsToNext": false,
+      "forms": {
+        "isolated": "ذ",
+        "initial": "ذ",
+        "medial": "ـذ",
+        "final": "ـذ"
+      },
+      "hint": "\"th\", as in \"this\""
+    },
+    {
+      "code": "ra",
+      "position": 10,
+      "letter": "ر",
+      "nameArabic": "راء",
+      "name": "Rā",
+      "transliteration": "r",
+      "soundDescription": "A rolled \"r\", made with a light tap of the tongue.",
+      "connectsToNext": false,
+      "forms": {
+        "isolated": "ر",
+        "initial": "ر",
+        "medial": "ـر",
+        "final": "ـر"
+      },
+      "hint": "a rolled \"r\""
+    },
+    {
+      "code": "zay",
+      "position": 11,
+      "letter": "ز",
+      "nameArabic": "زاي",
+      "name": "Zāy",
+      "transliteration": "z",
+      "soundDescription": "Like the \"z\" in \"zoo\".",
+      "connectsToNext": false,
+      "forms": {
+        "isolated": "ز",
+        "initial": "ز",
+        "medial": "ـز",
+        "final": "ـز"
+      },
+      "hint": "\"z\", as in \"zoo\""
+    },
+    {
+      "code": "sin",
+      "position": 12,
+      "letter": "س",
+      "nameArabic": "سين",
+      "name": "Sīn",
+      "transliteration": "s",
+      "soundDescription": "Like the \"s\" in \"sun\".",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "س",
+        "initial": "سـ",
+        "medial": "ـسـ",
+        "final": "ـس"
+      },
+      "hint": "\"s\", as in \"sun\""
+    },
+    {
+      "code": "shin",
+      "position": 13,
+      "letter": "ش",
+      "nameArabic": "شين",
+      "name": "Shīn",
+      "transliteration": "sh",
+      "soundDescription": "Like the \"sh\" in \"shoe\".",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ش",
+        "initial": "شـ",
+        "medial": "ـشـ",
+        "final": "ـش"
+      },
+      "hint": "\"sh\", as in \"shoe\""
+    },
+    {
+      "code": "sad",
+      "position": 14,
+      "letter": "ص",
+      "nameArabic": "صاد",
+      "name": "Ṣād",
+      "transliteration": "ṣ",
+      "soundDescription": "A heavy \"s\": said with the back of the tongue raised, which gives it a fuller, deeper sound. English has no equivalent.",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ص",
+        "initial": "صـ",
+        "medial": "ـصـ",
+        "final": "ـص"
+      },
+      "hint": "a heavy \"s\""
+    },
+    {
+      "code": "dad",
+      "position": 15,
+      "letter": "ض",
+      "nameArabic": "ضاد",
+      "name": "Ḍād",
+      "transliteration": "ḍ",
+      "soundDescription": "A heavy \"d\", made with the side of the tongue and the back of the tongue raised. It is one of the hardest letters to say, so learn it from a teacher.",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ض",
+        "initial": "ضـ",
+        "medial": "ـضـ",
+        "final": "ـض"
+      },
+      "hint": "a heavy \"d\""
+    },
+    {
+      "code": "ta_heavy",
+      "position": 16,
+      "letter": "ط",
+      "nameArabic": "طاء",
+      "name": "Ṭā",
+      "transliteration": "ṭ",
+      "soundDescription": "A heavy \"t\": said with the back of the tongue raised, which gives it a fuller, deeper sound.",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ط",
+        "initial": "طـ",
+        "medial": "ـطـ",
+        "final": "ـط"
+      },
+      "hint": "a heavy \"t\""
+    },
+    {
+      "code": "dha_heavy",
+      "position": 17,
+      "letter": "ظ",
+      "nameArabic": "ظاء",
+      "name": "Ẓā",
+      "transliteration": "ẓ",
+      "soundDescription": "A heavy version of the \"th\" in \"this\": the tip of the tongue between the teeth, with the back of the tongue raised.",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ظ",
+        "initial": "ظـ",
+        "medial": "ـظـ",
+        "final": "ـظ"
+      },
+      "hint": "a heavy \"th\", as in \"this\""
+    },
+    {
+      "code": "ayn",
+      "position": 18,
+      "letter": "ع",
+      "nameArabic": "عين",
+      "name": "ʿAyn",
+      "transliteration": "ʿ",
+      "soundDescription": "A voiced sound made by tightening the middle of the throat. English has no equivalent: listen to a teacher to learn it.",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ع",
+        "initial": "عـ",
+        "medial": "ـعـ",
+        "final": "ـع"
+      },
+      "hint": "a voiced sound from the throat"
+    },
+    {
+      "code": "ghayn",
+      "position": 19,
+      "letter": "غ",
+      "nameArabic": "غين",
+      "name": "Ghayn",
+      "transliteration": "gh",
+      "soundDescription": "A gargled sound from the top of the throat, close to the French \"r\".",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "غ",
+        "initial": "غـ",
+        "medial": "ـغـ",
+        "final": "ـغ"
+      },
+      "hint": "like a French \"r\""
+    },
+    {
+      "code": "fa",
+      "position": 20,
+      "letter": "ف",
+      "nameArabic": "فاء",
+      "name": "Fā",
+      "transliteration": "f",
+      "soundDescription": "Like the \"f\" in \"fish\".",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ف",
+        "initial": "فـ",
+        "medial": "ـفـ",
+        "final": "ـف"
+      },
+      "hint": "\"f\", as in \"fish\""
+    },
+    {
+      "code": "qaf",
+      "position": 21,
+      "letter": "ق",
+      "nameArabic": "قاف",
+      "name": "Qāf",
+      "transliteration": "q",
+      "soundDescription": "A deep \"k\" made further back, where the back of the tongue meets the soft palate. It is not the same as Kāf.",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ق",
+        "initial": "قـ",
+        "medial": "ـقـ",
+        "final": "ـق"
+      },
+      "hint": "a deep \"k\" from the back of the throat"
+    },
+    {
+      "code": "kaf",
+      "position": 22,
+      "letter": "ك",
+      "nameArabic": "كاف",
+      "name": "Kāf",
+      "transliteration": "k",
+      "soundDescription": "Like the \"k\" in \"kite\".",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ك",
+        "initial": "كـ",
+        "medial": "ـكـ",
+        "final": "ـك"
+      },
+      "hint": "\"k\", as in \"kite\""
+    },
+    {
+      "code": "lam",
+      "position": 23,
+      "letter": "ل",
+      "nameArabic": "لام",
+      "name": "Lām",
+      "transliteration": "l",
+      "soundDescription": "Like the \"l\" in \"lamp\".",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ل",
+        "initial": "لـ",
+        "medial": "ـلـ",
+        "final": "ـل"
+      },
+      "hint": "\"l\", as in \"lamp\""
+    },
+    {
+      "code": "mim",
+      "position": 24,
+      "letter": "م",
+      "nameArabic": "ميم",
+      "name": "Mīm",
+      "transliteration": "m",
+      "soundDescription": "Like the \"m\" in \"moon\".",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "م",
+        "initial": "مـ",
+        "medial": "ـمـ",
+        "final": "ـم"
+      },
+      "hint": "\"m\", as in \"moon\""
+    },
+    {
+      "code": "nun",
+      "position": 25,
+      "letter": "ن",
+      "nameArabic": "نون",
+      "name": "Nūn",
+      "transliteration": "n",
+      "soundDescription": "Like the \"n\" in \"noon\".",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ن",
+        "initial": "نـ",
+        "medial": "ـنـ",
+        "final": "ـن"
+      },
+      "hint": "\"n\", as in \"noon\""
+    },
+    {
+      "code": "ha",
+      "position": 26,
+      "letter": "ه",
+      "nameArabic": "هاء",
+      "name": "Hā",
+      "transliteration": "h",
+      "soundDescription": "Like the \"h\" in \"house\": a light breath. Not the same as the heavier Ḥā.",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ه",
+        "initial": "هـ",
+        "medial": "ـهـ",
+        "final": "ـه"
+      },
+      "hint": "\"h\", as in \"house\""
+    },
+    {
+      "code": "waw",
+      "position": 27,
+      "letter": "و",
+      "nameArabic": "واو",
+      "name": "Wāw",
+      "transliteration": "w",
+      "soundDescription": "Like the \"w\" in \"water\". It can also carry a long \"oo\" sound, which the vowel lessons cover.",
+      "connectsToNext": false,
+      "forms": {
+        "isolated": "و",
+        "initial": "و",
+        "medial": "ـو",
+        "final": "ـو"
+      },
+      "hint": "\"w\", as in \"water\""
+    },
+    {
+      "code": "ya",
+      "position": 28,
+      "letter": "ي",
+      "nameArabic": "ياء",
+      "name": "Yā",
+      "transliteration": "y",
+      "soundDescription": "Like the \"y\" in \"yes\". It can also carry a long \"ee\" sound, which the vowel lessons cover.",
+      "connectsToNext": true,
+      "forms": {
+        "isolated": "ي",
+        "initial": "يـ",
+        "medial": "ـيـ",
+        "final": "ـي"
+      },
+      "hint": "\"y\", as in \"yes\""
+    }
+  ],
+  "lessons": {
+    "arabic-alphabet": [
+      {
+        "slug": "alphabet-1",
+        "position": 1,
+        "title": "Alif to Thā",
+        "description": "ا Alif · ب Bā · ت Tā · ث Thā",
+        "kind": "LESSON",
+        "difficulty": 1,
+        "xpReward": 10,
+        "exercises": [
+          {
+            "key": "teach-alif",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Alif",
+              "arabic": "ا",
+              "subtitle": "ألف · Alif · sounds like long \"aa\", as in \"father\"",
+              "body": "Alif carries a long \"aa\" sound, as in \"father\". It is also the seat of the hamza, a short catch in the throat, which later lessons cover.",
+              "forms": {
+                "isolated": "ا",
+                "initial": "ا",
+                "medial": "ـا",
+                "final": "ـا"
+              },
+              "note": "Alif never joins to the letter after it."
+            },
+            "skills": [
+              "letter:alif"
+            ],
+            "options": [],
+            "position": 1
+          },
+          {
+            "key": "name-alif",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ا"
+            },
+            "explanation": "This is Alif (ألف). It sounds like long \"aa\", as in \"father\".",
+            "skills": [
+              "letter:alif"
+            ],
+            "options": [
+              {
+                "label": "Alif",
+                "correct": true
+              },
+              {
+                "label": "Bā",
+                "correct": false
+              },
+              {
+                "label": "Tā",
+                "correct": false
+              },
+              {
+                "label": "Thā",
+                "correct": false
+              }
+            ],
+            "position": 2
+          },
+          {
+            "key": "teach-ba",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Bā",
+              "arabic": "ب",
+              "subtitle": "باء · Bā · sounds like \"b\", as in \"bed\"",
+              "body": "Like the \"b\" in \"bed\".",
+              "forms": {
+                "isolated": "ب",
+                "initial": "بـ",
+                "medial": "ـبـ",
+                "final": "ـب"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:ba"
+            ],
+            "options": [],
+            "position": 3
+          },
+          {
+            "key": "name-ba",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ب"
+            },
+            "explanation": "This is Bā (باء). It sounds like \"b\", as in \"bed\".",
+            "skills": [
+              "letter:ba"
+            ],
+            "options": [
+              {
+                "label": "Thā",
+                "correct": false
+              },
+              {
+                "label": "Bā",
+                "correct": true
+              },
+              {
+                "label": "Nūn",
+                "correct": false
+              },
+              {
+                "label": "Tā",
+                "correct": false
+              }
+            ],
+            "position": 4
+          },
+          {
+            "key": "teach-ta",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Tā",
+              "arabic": "ت",
+              "subtitle": "تاء · Tā · sounds like \"t\", as in \"tea\"",
+              "body": "Like the \"t\" in \"tea\", but lighter: the tip of the tongue touches the back of the top front teeth.",
+              "forms": {
+                "isolated": "ت",
+                "initial": "تـ",
+                "medial": "ـتـ",
+                "final": "ـت"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:ta"
+            ],
+            "options": [],
+            "position": 5
+          },
+          {
+            "key": "name-ta",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ت"
+            },
+            "explanation": "This is Tā (تاء). It sounds like \"t\", as in \"tea\".",
+            "skills": [
+              "letter:ta"
+            ],
+            "options": [
+              {
+                "label": "Bā",
+                "correct": false
+              },
+              {
+                "label": "Thā",
+                "correct": false
+              },
+              {
+                "label": "Nūn",
+                "correct": false
+              },
+              {
+                "label": "Tā",
+                "correct": true
+              }
+            ],
+            "position": 6
+          },
+          {
+            "key": "teach-tha",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Thā",
+              "arabic": "ث",
+              "subtitle": "ثاء · Thā · sounds like \"th\", as in \"think\"",
+              "body": "Like the \"th\" in \"think\": the tip of the tongue between the teeth, with no voice.",
+              "forms": {
+                "isolated": "ث",
+                "initial": "ثـ",
+                "medial": "ـثـ",
+                "final": "ـث"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:tha"
+            ],
+            "options": [],
+            "position": 7
+          },
+          {
+            "key": "name-tha",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ث"
+            },
+            "explanation": "This is Thā (ثاء). It sounds like \"th\", as in \"think\".",
+            "skills": [
+              "letter:tha"
+            ],
+            "options": [
+              {
+                "label": "Tā",
+                "correct": false
+              },
+              {
+                "label": "Thā",
+                "correct": true
+              },
+              {
+                "label": "Bā",
+                "correct": false
+              },
+              {
+                "label": "Nūn",
+                "correct": false
+              }
+            ],
+            "position": 8
+          },
+          {
+            "key": "find-tha",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Thā?"
+            },
+            "explanation": "Thā is ث. Three dots above.",
+            "skills": [
+              "letter:tha"
+            ],
+            "options": [
+              {
+                "arabic": "ث",
+                "correct": true
+              },
+              {
+                "arabic": "ب",
+                "correct": false
+              },
+              {
+                "arabic": "ت",
+                "correct": false
+              },
+              {
+                "arabic": "ن",
+                "correct": false
+              }
+            ],
+            "position": 9
+          },
+          {
+            "key": "find-ta",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Tā?"
+            },
+            "explanation": "Tā is ت. Two dots above.",
+            "skills": [
+              "letter:ta"
+            ],
+            "options": [
+              {
+                "arabic": "ب",
+                "correct": false
+              },
+              {
+                "arabic": "ت",
+                "correct": true
+              },
+              {
+                "arabic": "ث",
+                "correct": false
+              },
+              {
+                "arabic": "ن",
+                "correct": false
+              }
+            ],
+            "position": 10
+          },
+          {
+            "key": "find-ba",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Bā?"
+            },
+            "explanation": "Bā is ب. One dot below.",
+            "skills": [
+              "letter:ba"
+            ],
+            "options": [
+              {
+                "arabic": "ث",
+                "correct": false
+              },
+              {
+                "arabic": "ب",
+                "correct": true
+              },
+              {
+                "arabic": "ت",
+                "correct": false
+              },
+              {
+                "arabic": "ن",
+                "correct": false
+              }
+            ],
+            "position": 11
+          },
+          {
+            "key": "sound-ta",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which sound does this letter make?",
+              "arabic": "ت"
+            },
+            "explanation": "Tā sounds like \"t\", as in \"tea\".",
+            "skills": [
+              "letter:ta"
+            ],
+            "options": [
+              {
+                "label": "a heavy \"t\"",
+                "correct": false
+              },
+              {
+                "label": "long \"aa\", as in \"father\"",
+                "correct": false
+              },
+              {
+                "label": "\"t\", as in \"tea\"",
+                "correct": true
+              },
+              {
+                "label": "\"b\", as in \"bed\"",
+                "correct": false
+              }
+            ],
+            "position": 12
+          },
+          {
+            "key": "sound-alif",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which sound does this letter make?",
+              "arabic": "ا"
+            },
+            "explanation": "Alif sounds like long \"aa\", as in \"father\".",
+            "skills": [
+              "letter:alif"
+            ],
+            "options": [
+              {
+                "label": "\"t\", as in \"tea\"",
+                "correct": false
+              },
+              {
+                "label": "\"b\", as in \"bed\"",
+                "correct": false
+              },
+              {
+                "label": "long \"aa\", as in \"father\"",
+                "correct": true
+              },
+              {
+                "label": "\"th\", as in \"think\"",
+                "correct": false
+              }
+            ],
+            "position": 13
+          },
+          {
+            "key": "match",
+            "type": "MATCH_PAIRS",
+            "prompt": {
+              "instruction": "Match each letter to its name"
+            },
+            "skills": [
+              "letter:alif",
+              "letter:ba",
+              "letter:ta",
+              "letter:tha"
+            ],
+            "options": [
+              {
+                "arabic": "ب",
+                "matchKey": "ba"
+              },
+              {
+                "arabic": "ث",
+                "matchKey": "tha"
+              },
+              {
+                "arabic": "ا",
+                "matchKey": "alif"
+              },
+              {
+                "arabic": "ت",
+                "matchKey": "ta"
+              },
+              {
+                "label": "Tā",
+                "matchKey": "ta"
+              },
+              {
+                "label": "Bā",
+                "matchKey": "ba"
+              },
+              {
+                "label": "Alif",
+                "matchKey": "alif"
+              },
+              {
+                "label": "Thā",
+                "matchKey": "tha"
+              }
+            ],
+            "position": 14
+          }
+        ],
+        "source": "arabic-alphabet-standard"
+      },
+      {
+        "slug": "alphabet-2",
+        "position": 2,
+        "title": "Jīm, Ḥā and Khā",
+        "description": "ج Jīm · ح Ḥā · خ Khā",
+        "kind": "LESSON",
+        "difficulty": 1,
+        "xpReward": 10,
+        "exercises": [
+          {
+            "key": "teach-jim",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Jīm",
+              "arabic": "ج",
+              "subtitle": "جيم · Jīm · sounds like \"j\", as in \"jam\"",
+              "body": "Like the \"j\" in \"jam\".",
+              "forms": {
+                "isolated": "ج",
+                "initial": "جـ",
+                "medial": "ـجـ",
+                "final": "ـج"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:jim"
+            ],
+            "options": [],
+            "position": 1
+          },
+          {
+            "key": "name-jim",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ج"
+            },
+            "explanation": "This is Jīm (جيم). It sounds like \"j\", as in \"jam\".",
+            "skills": [
+              "letter:jim"
+            ],
+            "options": [
+              {
+                "label": "Tā",
+                "correct": false
+              },
+              {
+                "label": "Jīm",
+                "correct": true
+              },
+              {
+                "label": "Ḥā",
+                "correct": false
+              },
+              {
+                "label": "Khā",
+                "correct": false
+              }
+            ],
+            "position": 2
+          },
+          {
+            "key": "teach-ha_heavy",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Ḥā",
+              "arabic": "ح",
+              "subtitle": "حاء · Ḥā · sounds like a breathy \"h\" from the throat",
+              "body": "A strong, breathy \"h\" made in the middle of the throat. English has no equivalent: it is stronger than the \"h\" in \"house\". Listen to a teacher to learn it well.",
+              "forms": {
+                "isolated": "ح",
+                "initial": "حـ",
+                "medial": "ـحـ",
+                "final": "ـح"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:ha_heavy"
+            ],
+            "options": [],
+            "position": 3
+          },
+          {
+            "key": "name-ha_heavy",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ح"
+            },
+            "explanation": "This is Ḥā (حاء). It sounds like a breathy \"h\" from the throat.",
+            "skills": [
+              "letter:ha_heavy"
+            ],
+            "options": [
+              {
+                "label": "Ḥā",
+                "correct": true
+              },
+              {
+                "label": "Hā",
+                "correct": false
+              },
+              {
+                "label": "Khā",
+                "correct": false
+              },
+              {
+                "label": "Jīm",
+                "correct": false
+              }
+            ],
+            "position": 4
+          },
+          {
+            "key": "teach-kha",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Khā",
+              "arabic": "خ",
+              "subtitle": "خاء · Khā · sounds like \"ch\", as in Scottish \"loch\"",
+              "body": "A rough sound from the top of the throat, like the \"ch\" in the Scottish \"loch\".",
+              "forms": {
+                "isolated": "خ",
+                "initial": "خـ",
+                "medial": "ـخـ",
+                "final": "ـخ"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:kha"
+            ],
+            "options": [],
+            "position": 5
+          },
+          {
+            "key": "name-kha",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "خ"
+            },
+            "explanation": "This is Khā (خاء). It sounds like \"ch\", as in Scottish \"loch\".",
+            "skills": [
+              "letter:kha"
+            ],
+            "options": [
+              {
+                "label": "Alif",
+                "correct": false
+              },
+              {
+                "label": "Ḥā",
+                "correct": false
+              },
+              {
+                "label": "Khā",
+                "correct": true
+              },
+              {
+                "label": "Jīm",
+                "correct": false
+              }
+            ],
+            "position": 6
+          },
+          {
+            "key": "find-ha_heavy",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Ḥā?"
+            },
+            "explanation": "Ḥā is ح. No dots.",
+            "skills": [
+              "letter:ha_heavy"
+            ],
+            "options": [
+              {
+                "arabic": "ح",
+                "correct": true
+              },
+              {
+                "arabic": "خ",
+                "correct": false
+              },
+              {
+                "arabic": "ه",
+                "correct": false
+              },
+              {
+                "arabic": "ج",
+                "correct": false
+              }
+            ],
+            "position": 7
+          },
+          {
+            "key": "find-jim",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Jīm?"
+            },
+            "explanation": "Jīm is ج. One dot inside.",
+            "skills": [
+              "letter:jim"
+            ],
+            "options": [
+              {
+                "arabic": "خ",
+                "correct": false
+              },
+              {
+                "arabic": "ت",
+                "correct": false
+              },
+              {
+                "arabic": "ج",
+                "correct": true
+              },
+              {
+                "arabic": "ح",
+                "correct": false
+              }
+            ],
+            "position": 8
+          },
+          {
+            "key": "find-kha",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Khā?"
+            },
+            "explanation": "Khā is خ. One dot above.",
+            "skills": [
+              "letter:kha"
+            ],
+            "options": [
+              {
+                "arabic": "خ",
+                "correct": true
+              },
+              {
+                "arabic": "ج",
+                "correct": false
+              },
+              {
+                "arabic": "ت",
+                "correct": false
+              },
+              {
+                "arabic": "ح",
+                "correct": false
+              }
+            ],
+            "position": 9
+          },
+          {
+            "key": "sound-jim",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which sound does this letter make?",
+              "arabic": "ج"
+            },
+            "explanation": "Jīm sounds like \"j\", as in \"jam\".",
+            "skills": [
+              "letter:jim"
+            ],
+            "options": [
+              {
+                "label": "\"j\", as in \"jam\"",
+                "correct": true
+              },
+              {
+                "label": "\"t\", as in \"tea\"",
+                "correct": false
+              },
+              {
+                "label": "long \"aa\", as in \"father\"",
+                "correct": false
+              },
+              {
+                "label": "\"th\", as in \"think\"",
+                "correct": false
+              }
+            ],
+            "position": 10
+          },
+          {
+            "key": "sound-kha",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which sound does this letter make?",
+              "arabic": "خ"
+            },
+            "explanation": "Khā sounds like \"ch\", as in Scottish \"loch\".",
+            "skills": [
+              "letter:kha"
+            ],
+            "options": [
+              {
+                "label": "\"t\", as in \"tea\"",
+                "correct": false
+              },
+              {
+                "label": "\"ch\", as in Scottish \"loch\"",
+                "correct": true
+              },
+              {
+                "label": "\"b\", as in \"bed\"",
+                "correct": false
+              },
+              {
+                "label": "\"th\", as in \"think\"",
+                "correct": false
+              }
+            ],
+            "position": 11
+          },
+          {
+            "key": "match",
+            "type": "MATCH_PAIRS",
+            "prompt": {
+              "instruction": "Match each letter to its name"
+            },
+            "skills": [
+              "letter:jim",
+              "letter:ha_heavy",
+              "letter:kha"
+            ],
+            "options": [
+              {
+                "arabic": "خ",
+                "matchKey": "kha"
+              },
+              {
+                "arabic": "ح",
+                "matchKey": "ha_heavy"
+              },
+              {
+                "arabic": "ج",
+                "matchKey": "jim"
+              },
+              {
+                "label": "Ḥā",
+                "matchKey": "ha_heavy"
+              },
+              {
+                "label": "Jīm",
+                "matchKey": "jim"
+              },
+              {
+                "label": "Khā",
+                "matchKey": "kha"
+              }
+            ],
+            "position": 12
+          },
+          {
+            "key": "review-ta",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Tā?"
+            },
+            "explanation": "Tā is ت. Two dots above.",
+            "skills": [
+              "letter:ta"
+            ],
+            "options": [
+              {
+                "arabic": "ت",
+                "correct": true
+              },
+              {
+                "arabic": "ث",
+                "correct": false
+              },
+              {
+                "arabic": "ب",
+                "correct": false
+              },
+              {
+                "arabic": "ن",
+                "correct": false
+              }
+            ],
+            "position": 13
+          },
+          {
+            "key": "review-alif",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Alif?"
+            },
+            "explanation": "Alif is ا.",
+            "skills": [
+              "letter:alif"
+            ],
+            "options": [
+              {
+                "arabic": "ا",
+                "correct": true
+              },
+              {
+                "arabic": "ب",
+                "correct": false
+              },
+              {
+                "arabic": "ج",
+                "correct": false
+              },
+              {
+                "arabic": "ث",
+                "correct": false
+              }
+            ],
+            "position": 14
+          }
+        ],
+        "source": "arabic-alphabet-standard"
+      },
+      {
+        "slug": "alphabet-3",
+        "position": 3,
+        "title": "Dāl to Zāy",
+        "description": "د Dāl · ذ Dhāl · ر Rā · ز Zāy",
+        "kind": "LESSON",
+        "difficulty": 1,
+        "xpReward": 10,
+        "exercises": [
+          {
+            "key": "teach-dal",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Dāl",
+              "arabic": "د",
+              "subtitle": "دال · Dāl · sounds like \"d\", as in \"door\"",
+              "body": "Like the \"d\" in \"door\".",
+              "forms": {
+                "isolated": "د",
+                "initial": "د",
+                "medial": "ـد",
+                "final": "ـد"
+              },
+              "note": "Dāl never joins to the letter after it."
+            },
+            "skills": [
+              "letter:dal"
+            ],
+            "options": [],
+            "position": 1
+          },
+          {
+            "key": "name-dal",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "د"
+            },
+            "explanation": "This is Dāl (دال). It sounds like \"d\", as in \"door\".",
+            "skills": [
+              "letter:dal"
+            ],
+            "options": [
+              {
+                "label": "Tā",
+                "correct": false
+              },
+              {
+                "label": "Khā",
+                "correct": false
+              },
+              {
+                "label": "Dhāl",
+                "correct": false
+              },
+              {
+                "label": "Dāl",
+                "correct": true
+              }
+            ],
+            "position": 2
+          },
+          {
+            "key": "teach-dhal",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Dhāl",
+              "arabic": "ذ",
+              "subtitle": "ذال · Dhāl · sounds like \"th\", as in \"this\"",
+              "body": "Like the \"th\" in \"this\": the tip of the tongue between the teeth, with voice.",
+              "forms": {
+                "isolated": "ذ",
+                "initial": "ذ",
+                "medial": "ـذ",
+                "final": "ـذ"
+              },
+              "note": "Dhāl never joins to the letter after it."
+            },
+            "skills": [
+              "letter:dhal"
+            ],
+            "options": [],
+            "position": 3
+          },
+          {
+            "key": "name-dhal",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ذ"
+            },
+            "explanation": "This is Dhāl (ذال). It sounds like \"th\", as in \"this\".",
+            "skills": [
+              "letter:dhal"
+            ],
+            "options": [
+              {
+                "label": "Dāl",
+                "correct": false
+              },
+              {
+                "label": "Alif",
+                "correct": false
+              },
+              {
+                "label": "Dhāl",
+                "correct": true
+              },
+              {
+                "label": "Ḥā",
+                "correct": false
+              }
+            ],
+            "position": 4
+          },
+          {
+            "key": "teach-ra",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Rā",
+              "arabic": "ر",
+              "subtitle": "راء · Rā · sounds like a rolled \"r\"",
+              "body": "A rolled \"r\", made with a light tap of the tongue.",
+              "forms": {
+                "isolated": "ر",
+                "initial": "ر",
+                "medial": "ـر",
+                "final": "ـر"
+              },
+              "note": "Rā never joins to the letter after it."
+            },
+            "skills": [
+              "letter:ra"
+            ],
+            "options": [],
+            "position": 5
+          },
+          {
+            "key": "name-ra",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ر"
+            },
+            "explanation": "This is Rā (راء). It sounds like a rolled \"r\".",
+            "skills": [
+              "letter:ra"
+            ],
+            "options": [
+              {
+                "label": "Zāy",
+                "correct": false
+              },
+              {
+                "label": "Wāw",
+                "correct": false
+              },
+              {
+                "label": "Dāl",
+                "correct": false
+              },
+              {
+                "label": "Rā",
+                "correct": true
+              }
+            ],
+            "position": 6
+          },
+          {
+            "key": "teach-zay",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Zāy",
+              "arabic": "ز",
+              "subtitle": "زاي · Zāy · sounds like \"z\", as in \"zoo\"",
+              "body": "Like the \"z\" in \"zoo\".",
+              "forms": {
+                "isolated": "ز",
+                "initial": "ز",
+                "medial": "ـز",
+                "final": "ـز"
+              },
+              "note": "Zāy never joins to the letter after it."
+            },
+            "skills": [
+              "letter:zay"
+            ],
+            "options": [],
+            "position": 7
+          },
+          {
+            "key": "name-zay",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ز"
+            },
+            "explanation": "This is Zāy (زاي). It sounds like \"z\", as in \"zoo\".",
+            "skills": [
+              "letter:zay"
+            ],
+            "options": [
+              {
+                "label": "Wāw",
+                "correct": false
+              },
+              {
+                "label": "Rā",
+                "correct": false
+              },
+              {
+                "label": "Zāy",
+                "correct": true
+              },
+              {
+                "label": "Tā",
+                "correct": false
+              }
+            ],
+            "position": 8
+          },
+          {
+            "key": "find-zay",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Zāy?"
+            },
+            "explanation": "Zāy is ز. One dot above.",
+            "skills": [
+              "letter:zay"
+            ],
+            "options": [
+              {
+                "arabic": "ز",
+                "correct": true
+              },
+              {
+                "arabic": "ر",
+                "correct": false
+              },
+              {
+                "arabic": "ب",
+                "correct": false
+              },
+              {
+                "arabic": "و",
+                "correct": false
+              }
+            ],
+            "position": 9
+          },
+          {
+            "key": "find-ra",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Rā?"
+            },
+            "explanation": "Rā is ر. No dot.",
+            "skills": [
+              "letter:ra"
+            ],
+            "options": [
+              {
+                "arabic": "ز",
+                "correct": false
+              },
+              {
+                "arabic": "ب",
+                "correct": false
+              },
+              {
+                "arabic": "ر",
+                "correct": true
+              },
+              {
+                "arabic": "و",
+                "correct": false
+              }
+            ],
+            "position": 10
+          },
+          {
+            "key": "find-dhal",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Dhāl?"
+            },
+            "explanation": "Dhāl is ذ. One dot above.",
+            "skills": [
+              "letter:dhal"
+            ],
+            "options": [
+              {
+                "arabic": "ر",
+                "correct": false
+              },
+              {
+                "arabic": "ذ",
+                "correct": true
+              },
+              {
+                "arabic": "ح",
+                "correct": false
+              },
+              {
+                "arabic": "د",
+                "correct": false
+              }
+            ],
+            "position": 11
+          },
+          {
+            "key": "sound-dal",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which sound does this letter make?",
+              "arabic": "د"
+            },
+            "explanation": "Dāl sounds like \"d\", as in \"door\".",
+            "skills": [
+              "letter:dal"
+            ],
+            "options": [
+              {
+                "label": "a rolled \"r\"",
+                "correct": false
+              },
+              {
+                "label": "\"d\", as in \"door\"",
+                "correct": true
+              },
+              {
+                "label": "\"th\", as in \"this\"",
+                "correct": false
+              },
+              {
+                "label": "a heavy \"d\"",
+                "correct": false
+              }
+            ],
+            "position": 12
+          },
+          {
+            "key": "sound-zay",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which sound does this letter make?",
+              "arabic": "ز"
+            },
+            "explanation": "Zāy sounds like \"z\", as in \"zoo\".",
+            "skills": [
+              "letter:zay"
+            ],
+            "options": [
+              {
+                "label": "\"z\", as in \"zoo\"",
+                "correct": true
+              },
+              {
+                "label": "a heavy \"th\", as in \"this\"",
+                "correct": false
+              },
+              {
+                "label": "\"j\", as in \"jam\"",
+                "correct": false
+              },
+              {
+                "label": "\"th\", as in \"this\"",
+                "correct": false
+              }
+            ],
+            "position": 13
+          },
+          {
+            "key": "match",
+            "type": "MATCH_PAIRS",
+            "prompt": {
+              "instruction": "Match each letter to its name"
+            },
+            "skills": [
+              "letter:dal",
+              "letter:dhal",
+              "letter:ra",
+              "letter:zay"
+            ],
+            "options": [
+              {
+                "arabic": "د",
+                "matchKey": "dal"
+              },
+              {
+                "arabic": "ز",
+                "matchKey": "zay"
+              },
+              {
+                "arabic": "ذ",
+                "matchKey": "dhal"
+              },
+              {
+                "arabic": "ر",
+                "matchKey": "ra"
+              },
+              {
+                "label": "Dhāl",
+                "matchKey": "dhal"
+              },
+              {
+                "label": "Zāy",
+                "matchKey": "zay"
+              },
+              {
+                "label": "Rā",
+                "matchKey": "ra"
+              },
+              {
+                "label": "Dāl",
+                "matchKey": "dal"
+              }
+            ],
+            "position": 14
+          },
+          {
+            "key": "review-alif",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Alif?"
+            },
+            "explanation": "Alif is ا.",
+            "skills": [
+              "letter:alif"
+            ],
+            "options": [
+              {
+                "arabic": "ر",
+                "correct": false
+              },
+              {
+                "arabic": "ا",
+                "correct": true
+              },
+              {
+                "arabic": "ز",
+                "correct": false
+              },
+              {
+                "arabic": "ذ",
+                "correct": false
+              }
+            ],
+            "position": 15
+          },
+          {
+            "key": "review-ba",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Bā?"
+            },
+            "explanation": "Bā is ب. One dot below.",
+            "skills": [
+              "letter:ba"
+            ],
+            "options": [
+              {
+                "arabic": "ن",
+                "correct": false
+              },
+              {
+                "arabic": "ث",
+                "correct": false
+              },
+              {
+                "arabic": "ت",
+                "correct": false
+              },
+              {
+                "arabic": "ب",
+                "correct": true
+              }
+            ],
+            "position": 16
+          }
+        ],
+        "source": "arabic-alphabet-standard"
+      },
+      {
+        "slug": "alphabet-4",
+        "position": 4,
+        "title": "Sīn to Ḍād",
+        "description": "س Sīn · ش Shīn · ص Ṣād · ض Ḍād",
+        "kind": "LESSON",
+        "difficulty": 1,
+        "xpReward": 10,
+        "exercises": [
+          {
+            "key": "teach-sin",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Sīn",
+              "arabic": "س",
+              "subtitle": "سين · Sīn · sounds like \"s\", as in \"sun\"",
+              "body": "Like the \"s\" in \"sun\".",
+              "forms": {
+                "isolated": "س",
+                "initial": "سـ",
+                "medial": "ـسـ",
+                "final": "ـس"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:sin"
+            ],
+            "options": [],
+            "position": 1
+          },
+          {
+            "key": "name-sin",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "س"
+            },
+            "explanation": "This is Sīn (سين). It sounds like \"s\", as in \"sun\".",
+            "skills": [
+              "letter:sin"
+            ],
+            "options": [
+              {
+                "label": "Sīn",
+                "correct": true
+              },
+              {
+                "label": "Shīn",
+                "correct": false
+              },
+              {
+                "label": "Bā",
+                "correct": false
+              },
+              {
+                "label": "Alif",
+                "correct": false
+              }
+            ],
+            "position": 2
+          },
+          {
+            "key": "teach-shin",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Shīn",
+              "arabic": "ش",
+              "subtitle": "شين · Shīn · sounds like \"sh\", as in \"shoe\"",
+              "body": "Like the \"sh\" in \"shoe\".",
+              "forms": {
+                "isolated": "ش",
+                "initial": "شـ",
+                "medial": "ـشـ",
+                "final": "ـش"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:shin"
+            ],
+            "options": [],
+            "position": 3
+          },
+          {
+            "key": "name-shin",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ش"
+            },
+            "explanation": "This is Shīn (شين). It sounds like \"sh\", as in \"shoe\".",
+            "skills": [
+              "letter:shin"
+            ],
+            "options": [
+              {
+                "label": "Sīn",
+                "correct": false
+              },
+              {
+                "label": "Shīn",
+                "correct": true
+              },
+              {
+                "label": "Khā",
+                "correct": false
+              },
+              {
+                "label": "Tā",
+                "correct": false
+              }
+            ],
+            "position": 4
+          },
+          {
+            "key": "teach-sad",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Ṣād",
+              "arabic": "ص",
+              "subtitle": "صاد · Ṣād · sounds like a heavy \"s\"",
+              "body": "A heavy \"s\": said with the back of the tongue raised, which gives it a fuller, deeper sound. English has no equivalent.",
+              "forms": {
+                "isolated": "ص",
+                "initial": "صـ",
+                "medial": "ـصـ",
+                "final": "ـص"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:sad"
+            ],
+            "options": [],
+            "position": 5
+          },
+          {
+            "key": "name-sad",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ص"
+            },
+            "explanation": "This is Ṣād (صاد). It sounds like a heavy \"s\".",
+            "skills": [
+              "letter:sad"
+            ],
+            "options": [
+              {
+                "label": "Ṣād",
+                "correct": true
+              },
+              {
+                "label": "Tā",
+                "correct": false
+              },
+              {
+                "label": "Ḍād",
+                "correct": false
+              },
+              {
+                "label": "Thā",
+                "correct": false
+              }
+            ],
+            "position": 6
+          },
+          {
+            "key": "teach-dad",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Ḍād",
+              "arabic": "ض",
+              "subtitle": "ضاد · Ḍād · sounds like a heavy \"d\"",
+              "body": "A heavy \"d\", made with the side of the tongue and the back of the tongue raised. It is one of the hardest letters to say, so learn it from a teacher.",
+              "forms": {
+                "isolated": "ض",
+                "initial": "ضـ",
+                "medial": "ـضـ",
+                "final": "ـض"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:dad"
+            ],
+            "options": [],
+            "position": 7
+          },
+          {
+            "key": "name-dad",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ض"
+            },
+            "explanation": "This is Ḍād (ضاد). It sounds like a heavy \"d\".",
+            "skills": [
+              "letter:dad"
+            ],
+            "options": [
+              {
+                "label": "Ḍād",
+                "correct": true
+              },
+              {
+                "label": "Ḥā",
+                "correct": false
+              },
+              {
+                "label": "Rā",
+                "correct": false
+              },
+              {
+                "label": "Ṣād",
+                "correct": false
+              }
+            ],
+            "position": 8
+          },
+          {
+            "key": "find-sin",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Sīn?"
+            },
+            "explanation": "Sīn is س. No dots.",
+            "skills": [
+              "letter:sin"
+            ],
+            "options": [
+              {
+                "arabic": "س",
+                "correct": true
+              },
+              {
+                "arabic": "ش",
+                "correct": false
+              },
+              {
+                "arabic": "ص",
+                "correct": false
+              },
+              {
+                "arabic": "خ",
+                "correct": false
+              }
+            ],
+            "position": 9
+          },
+          {
+            "key": "find-dad",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Ḍād?"
+            },
+            "explanation": "Ḍād is ض. One dot above.",
+            "skills": [
+              "letter:dad"
+            ],
+            "options": [
+              {
+                "arabic": "ذ",
+                "correct": false
+              },
+              {
+                "arabic": "ض",
+                "correct": true
+              },
+              {
+                "arabic": "ص",
+                "correct": false
+              },
+              {
+                "arabic": "ث",
+                "correct": false
+              }
+            ],
+            "position": 10
+          },
+          {
+            "key": "find-sad",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Ṣād?"
+            },
+            "explanation": "Ṣād is ص. No dot.",
+            "skills": [
+              "letter:sad"
+            ],
+            "options": [
+              {
+                "arabic": "ذ",
+                "correct": false
+              },
+              {
+                "arabic": "ص",
+                "correct": true
+              },
+              {
+                "arabic": "ث",
+                "correct": false
+              },
+              {
+                "arabic": "ض",
+                "correct": false
+              }
+            ],
+            "position": 11
+          },
+          {
+            "key": "sound-shin",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which sound does this letter make?",
+              "arabic": "ش"
+            },
+            "explanation": "Shīn sounds like \"sh\", as in \"shoe\".",
+            "skills": [
+              "letter:shin"
+            ],
+            "options": [
+              {
+                "label": "\"j\", as in \"jam\"",
+                "correct": false
+              },
+              {
+                "label": "a rolled \"r\"",
+                "correct": false
+              },
+              {
+                "label": "\"sh\", as in \"shoe\"",
+                "correct": true
+              },
+              {
+                "label": "\"d\", as in \"door\"",
+                "correct": false
+              }
+            ],
+            "position": 12
+          },
+          {
+            "key": "sound-dad",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which sound does this letter make?",
+              "arabic": "ض"
+            },
+            "explanation": "Ḍād sounds like a heavy \"d\".",
+            "skills": [
+              "letter:dad"
+            ],
+            "options": [
+              {
+                "label": "\"d\", as in \"door\"",
+                "correct": false
+              },
+              {
+                "label": "\"ch\", as in Scottish \"loch\"",
+                "correct": false
+              },
+              {
+                "label": "a rolled \"r\"",
+                "correct": false
+              },
+              {
+                "label": "a heavy \"d\"",
+                "correct": true
+              }
+            ],
+            "position": 13
+          },
+          {
+            "key": "match",
+            "type": "MATCH_PAIRS",
+            "prompt": {
+              "instruction": "Match each letter to its name"
+            },
+            "skills": [
+              "letter:sin",
+              "letter:shin",
+              "letter:sad",
+              "letter:dad"
+            ],
+            "options": [
+              {
+                "arabic": "س",
+                "matchKey": "sin"
+              },
+              {
+                "arabic": "ص",
+                "matchKey": "sad"
+              },
+              {
+                "arabic": "ض",
+                "matchKey": "dad"
+              },
+              {
+                "arabic": "ش",
+                "matchKey": "shin"
+              },
+              {
+                "label": "Ṣād",
+                "matchKey": "sad"
+              },
+              {
+                "label": "Sīn",
+                "matchKey": "sin"
+              },
+              {
+                "label": "Ḍād",
+                "matchKey": "dad"
+              },
+              {
+                "label": "Shīn",
+                "matchKey": "shin"
+              }
+            ],
+            "position": 14
+          },
+          {
+            "key": "review-zay",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Zāy?"
+            },
+            "explanation": "Zāy is ز. One dot above.",
+            "skills": [
+              "letter:zay"
+            ],
+            "options": [
+              {
+                "arabic": "ز",
+                "correct": true
+              },
+              {
+                "arabic": "ذ",
+                "correct": false
+              },
+              {
+                "arabic": "و",
+                "correct": false
+              },
+              {
+                "arabic": "ر",
+                "correct": false
+              }
+            ],
+            "position": 15
+          },
+          {
+            "key": "review-ha_heavy",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Ḥā?"
+            },
+            "explanation": "Ḥā is ح. No dots.",
+            "skills": [
+              "letter:ha_heavy"
+            ],
+            "options": [
+              {
+                "arabic": "خ",
+                "correct": false
+              },
+              {
+                "arabic": "ح",
+                "correct": true
+              },
+              {
+                "arabic": "ه",
+                "correct": false
+              },
+              {
+                "arabic": "ج",
+                "correct": false
+              }
+            ],
+            "position": 16
+          }
+        ],
+        "source": "arabic-alphabet-standard"
+      },
+      {
+        "slug": "alphabet-5",
+        "position": 5,
+        "title": "Ṭā to Ghayn",
+        "description": "ط Ṭā · ظ Ẓā · ع ʿAyn · غ Ghayn",
+        "kind": "LESSON",
+        "difficulty": 1,
+        "xpReward": 10,
+        "exercises": [
+          {
+            "key": "teach-ta_heavy",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Ṭā",
+              "arabic": "ط",
+              "subtitle": "طاء · Ṭā · sounds like a heavy \"t\"",
+              "body": "A heavy \"t\": said with the back of the tongue raised, which gives it a fuller, deeper sound.",
+              "forms": {
+                "isolated": "ط",
+                "initial": "طـ",
+                "medial": "ـطـ",
+                "final": "ـط"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:ta_heavy"
+            ],
+            "options": [],
+            "position": 1
+          },
+          {
+            "key": "name-ta_heavy",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ط"
+            },
+            "explanation": "This is Ṭā (طاء). It sounds like a heavy \"t\".",
+            "skills": [
+              "letter:ta_heavy"
+            ],
+            "options": [
+              {
+                "label": "ʿAyn",
+                "correct": false
+              },
+              {
+                "label": "Ṭā",
+                "correct": true
+              },
+              {
+                "label": "Ẓā",
+                "correct": false
+              },
+              {
+                "label": "Dhāl",
+                "correct": false
+              }
+            ],
+            "position": 2
+          },
+          {
+            "key": "teach-dha_heavy",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Ẓā",
+              "arabic": "ظ",
+              "subtitle": "ظاء · Ẓā · sounds like a heavy \"th\", as in \"this\"",
+              "body": "A heavy version of the \"th\" in \"this\": the tip of the tongue between the teeth, with the back of the tongue raised.",
+              "forms": {
+                "isolated": "ظ",
+                "initial": "ظـ",
+                "medial": "ـظـ",
+                "final": "ـظ"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:dha_heavy"
+            ],
+            "options": [],
+            "position": 3
+          },
+          {
+            "key": "name-dha_heavy",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ظ"
+            },
+            "explanation": "This is Ẓā (ظاء). It sounds like a heavy \"th\", as in \"this\".",
+            "skills": [
+              "letter:dha_heavy"
+            ],
+            "options": [
+              {
+                "label": "Ṭā",
+                "correct": false
+              },
+              {
+                "label": "Shīn",
+                "correct": false
+              },
+              {
+                "label": "Ẓā",
+                "correct": true
+              },
+              {
+                "label": "Ghayn",
+                "correct": false
+              }
+            ],
+            "position": 4
+          },
+          {
+            "key": "teach-ayn",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet ʿAyn",
+              "arabic": "ع",
+              "subtitle": "عين · ʿAyn · sounds like a voiced sound from the throat",
+              "body": "A voiced sound made by tightening the middle of the throat. English has no equivalent: listen to a teacher to learn it.",
+              "forms": {
+                "isolated": "ع",
+                "initial": "عـ",
+                "medial": "ـعـ",
+                "final": "ـع"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:ayn"
+            ],
+            "options": [],
+            "position": 5
+          },
+          {
+            "key": "name-ayn",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ع"
+            },
+            "explanation": "This is ʿAyn (عين). It sounds like a voiced sound from the throat.",
+            "skills": [
+              "letter:ayn"
+            ],
+            "options": [
+              {
+                "label": "Rā",
+                "correct": false
+              },
+              {
+                "label": "Ghayn",
+                "correct": false
+              },
+              {
+                "label": "Dāl",
+                "correct": false
+              },
+              {
+                "label": "ʿAyn",
+                "correct": true
+              }
+            ],
+            "position": 6
+          },
+          {
+            "key": "teach-ghayn",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Ghayn",
+              "arabic": "غ",
+              "subtitle": "غين · Ghayn · sounds like like a French \"r\"",
+              "body": "A gargled sound from the top of the throat, close to the French \"r\".",
+              "forms": {
+                "isolated": "غ",
+                "initial": "غـ",
+                "medial": "ـغـ",
+                "final": "ـغ"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:ghayn"
+            ],
+            "options": [],
+            "position": 7
+          },
+          {
+            "key": "name-ghayn",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "غ"
+            },
+            "explanation": "This is Ghayn (غين). It sounds like like a French \"r\".",
+            "skills": [
+              "letter:ghayn"
+            ],
+            "options": [
+              {
+                "label": "Sīn",
+                "correct": false
+              },
+              {
+                "label": "Ghayn",
+                "correct": true
+              },
+              {
+                "label": "ʿAyn",
+                "correct": false
+              },
+              {
+                "label": "Dāl",
+                "correct": false
+              }
+            ],
+            "position": 8
+          },
+          {
+            "key": "find-ayn",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is ʿAyn?"
+            },
+            "explanation": "ʿAyn is ع. No dot.",
+            "skills": [
+              "letter:ayn"
+            ],
+            "options": [
+              {
+                "arabic": "س",
+                "correct": false
+              },
+              {
+                "arabic": "ع",
+                "correct": true
+              },
+              {
+                "arabic": "ب",
+                "correct": false
+              },
+              {
+                "arabic": "غ",
+                "correct": false
+              }
+            ],
+            "position": 9
+          },
+          {
+            "key": "find-ta_heavy",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Ṭā?"
+            },
+            "explanation": "Ṭā is ط. No dot.",
+            "skills": [
+              "letter:ta_heavy"
+            ],
+            "options": [
+              {
+                "arabic": "ز",
+                "correct": false
+              },
+              {
+                "arabic": "ط",
+                "correct": true
+              },
+              {
+                "arabic": "ظ",
+                "correct": false
+              },
+              {
+                "arabic": "ج",
+                "correct": false
+              }
+            ],
+            "position": 10
+          },
+          {
+            "key": "find-ghayn",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Ghayn?"
+            },
+            "explanation": "Ghayn is غ. One dot above.",
+            "skills": [
+              "letter:ghayn"
+            ],
+            "options": [
+              {
+                "arabic": "ع",
+                "correct": false
+              },
+              {
+                "arabic": "ظ",
+                "correct": false
+              },
+              {
+                "arabic": "ز",
+                "correct": false
+              },
+              {
+                "arabic": "غ",
+                "correct": true
+              }
+            ],
+            "position": 11
+          },
+          {
+            "key": "sound-dha_heavy",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which sound does this letter make?",
+              "arabic": "ظ"
+            },
+            "explanation": "Ẓā sounds like a heavy \"th\", as in \"this\".",
+            "skills": [
+              "letter:dha_heavy"
+            ],
+            "options": [
+              {
+                "label": "\"z\", as in \"zoo\"",
+                "correct": false
+              },
+              {
+                "label": "\"th\", as in \"this\"",
+                "correct": false
+              },
+              {
+                "label": "a heavy \"th\", as in \"this\"",
+                "correct": true
+              },
+              {
+                "label": "a rolled \"r\"",
+                "correct": false
+              }
+            ],
+            "position": 12
+          },
+          {
+            "key": "sound-ghayn",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which sound does this letter make?",
+              "arabic": "غ"
+            },
+            "explanation": "Ghayn sounds like like a French \"r\".",
+            "skills": [
+              "letter:ghayn"
+            ],
+            "options": [
+              {
+                "label": "like a French \"r\"",
+                "correct": true
+              },
+              {
+                "label": "\"sh\", as in \"shoe\"",
+                "correct": false
+              },
+              {
+                "label": "\"b\", as in \"bed\"",
+                "correct": false
+              },
+              {
+                "label": "\"j\", as in \"jam\"",
+                "correct": false
+              }
+            ],
+            "position": 13
+          },
+          {
+            "key": "match",
+            "type": "MATCH_PAIRS",
+            "prompt": {
+              "instruction": "Match each letter to its name"
+            },
+            "skills": [
+              "letter:ta_heavy",
+              "letter:dha_heavy",
+              "letter:ayn",
+              "letter:ghayn"
+            ],
+            "options": [
+              {
+                "arabic": "ط",
+                "matchKey": "ta_heavy"
+              },
+              {
+                "arabic": "غ",
+                "matchKey": "ghayn"
+              },
+              {
+                "arabic": "ظ",
+                "matchKey": "dha_heavy"
+              },
+              {
+                "arabic": "ع",
+                "matchKey": "ayn"
+              },
+              {
+                "label": "Ṭā",
+                "matchKey": "ta_heavy"
+              },
+              {
+                "label": "Ghayn",
+                "matchKey": "ghayn"
+              },
+              {
+                "label": "ʿAyn",
+                "matchKey": "ayn"
+              },
+              {
+                "label": "Ẓā",
+                "matchKey": "dha_heavy"
+              }
+            ],
+            "position": 14
+          },
+          {
+            "key": "review-sad",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Ṣād?"
+            },
+            "explanation": "Ṣād is ص. No dot.",
+            "skills": [
+              "letter:sad"
+            ],
+            "options": [
+              {
+                "arabic": "خ",
+                "correct": false
+              },
+              {
+                "arabic": "ص",
+                "correct": true
+              },
+              {
+                "arabic": "ض",
+                "correct": false
+              },
+              {
+                "arabic": "ش",
+                "correct": false
+              }
+            ],
+            "position": 15
+          },
+          {
+            "key": "review-jim",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Jīm?"
+            },
+            "explanation": "Jīm is ج. One dot inside.",
+            "skills": [
+              "letter:jim"
+            ],
+            "options": [
+              {
+                "arabic": "ح",
+                "correct": false
+              },
+              {
+                "arabic": "خ",
+                "correct": false
+              },
+              {
+                "arabic": "ز",
+                "correct": false
+              },
+              {
+                "arabic": "ج",
+                "correct": true
+              }
+            ],
+            "position": 16
+          }
+        ],
+        "source": "arabic-alphabet-standard"
+      },
+      {
+        "slug": "alphabet-6",
+        "position": 6,
+        "title": "Fā to Lām",
+        "description": "ف Fā · ق Qāf · ك Kāf · ل Lām",
+        "kind": "LESSON",
+        "difficulty": 1,
+        "xpReward": 10,
+        "exercises": [
+          {
+            "key": "teach-fa",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Fā",
+              "arabic": "ف",
+              "subtitle": "فاء · Fā · sounds like \"f\", as in \"fish\"",
+              "body": "Like the \"f\" in \"fish\".",
+              "forms": {
+                "isolated": "ف",
+                "initial": "فـ",
+                "medial": "ـفـ",
+                "final": "ـف"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:fa"
+            ],
+            "options": [],
+            "position": 1
+          },
+          {
+            "key": "name-fa",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ف"
+            },
+            "explanation": "This is Fā (فاء). It sounds like \"f\", as in \"fish\".",
+            "skills": [
+              "letter:fa"
+            ],
+            "options": [
+              {
+                "label": "Shīn",
+                "correct": false
+              },
+              {
+                "label": "Fā",
+                "correct": true
+              },
+              {
+                "label": "Ṭā",
+                "correct": false
+              },
+              {
+                "label": "Qāf",
+                "correct": false
+              }
+            ],
+            "position": 2
+          },
+          {
+            "key": "teach-qaf",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Qāf",
+              "arabic": "ق",
+              "subtitle": "قاف · Qāf · sounds like a deep \"k\" from the back of the throat",
+              "body": "A deep \"k\" made further back, where the back of the tongue meets the soft palate. It is not the same as Kāf.",
+              "forms": {
+                "isolated": "ق",
+                "initial": "قـ",
+                "medial": "ـقـ",
+                "final": "ـق"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:qaf"
+            ],
+            "options": [],
+            "position": 3
+          },
+          {
+            "key": "name-qaf",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ق"
+            },
+            "explanation": "This is Qāf (قاف). It sounds like a deep \"k\" from the back of the throat.",
+            "skills": [
+              "letter:qaf"
+            ],
+            "options": [
+              {
+                "label": "Lām",
+                "correct": false
+              },
+              {
+                "label": "Dāl",
+                "correct": false
+              },
+              {
+                "label": "Fā",
+                "correct": false
+              },
+              {
+                "label": "Qāf",
+                "correct": true
+              }
+            ],
+            "position": 4
+          },
+          {
+            "key": "teach-kaf",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Kāf",
+              "arabic": "ك",
+              "subtitle": "كاف · Kāf · sounds like \"k\", as in \"kite\"",
+              "body": "Like the \"k\" in \"kite\".",
+              "forms": {
+                "isolated": "ك",
+                "initial": "كـ",
+                "medial": "ـكـ",
+                "final": "ـك"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:kaf"
+            ],
+            "options": [],
+            "position": 5
+          },
+          {
+            "key": "name-kaf",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ك"
+            },
+            "explanation": "This is Kāf (كاف). It sounds like \"k\", as in \"kite\".",
+            "skills": [
+              "letter:kaf"
+            ],
+            "options": [
+              {
+                "label": "Lām",
+                "correct": false
+              },
+              {
+                "label": "Zāy",
+                "correct": false
+              },
+              {
+                "label": "Kāf",
+                "correct": true
+              },
+              {
+                "label": "Jīm",
+                "correct": false
+              }
+            ],
+            "position": 6
+          },
+          {
+            "key": "teach-lam",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Lām",
+              "arabic": "ل",
+              "subtitle": "لام · Lām · sounds like \"l\", as in \"lamp\"",
+              "body": "Like the \"l\" in \"lamp\".",
+              "forms": {
+                "isolated": "ل",
+                "initial": "لـ",
+                "medial": "ـلـ",
+                "final": "ـل"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:lam"
+            ],
+            "options": [],
+            "position": 7
+          },
+          {
+            "key": "name-lam",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ل"
+            },
+            "explanation": "This is Lām (لام). It sounds like \"l\", as in \"lamp\".",
+            "skills": [
+              "letter:lam"
+            ],
+            "options": [
+              {
+                "label": "Lām",
+                "correct": true
+              },
+              {
+                "label": "Kāf",
+                "correct": false
+              },
+              {
+                "label": "Ḍād",
+                "correct": false
+              },
+              {
+                "label": "Fā",
+                "correct": false
+              }
+            ],
+            "position": 8
+          },
+          {
+            "key": "find-fa",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Fā?"
+            },
+            "explanation": "Fā is ف. One dot above.",
+            "skills": [
+              "letter:fa"
+            ],
+            "options": [
+              {
+                "arabic": "ف",
+                "correct": true
+              },
+              {
+                "arabic": "غ",
+                "correct": false
+              },
+              {
+                "arabic": "ع",
+                "correct": false
+              },
+              {
+                "arabic": "ق",
+                "correct": false
+              }
+            ],
+            "position": 9
+          },
+          {
+            "key": "find-lam",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Lām?"
+            },
+            "explanation": "Lām is ل.",
+            "skills": [
+              "letter:lam"
+            ],
+            "options": [
+              {
+                "arabic": "ب",
+                "correct": false
+              },
+              {
+                "arabic": "ك",
+                "correct": false
+              },
+              {
+                "arabic": "ح",
+                "correct": false
+              },
+              {
+                "arabic": "ل",
+                "correct": true
+              }
+            ],
+            "position": 10
+          },
+          {
+            "key": "find-qaf",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Qāf?"
+            },
+            "explanation": "Qāf is ق. Two dots above.",
+            "skills": [
+              "letter:qaf"
+            ],
+            "options": [
+              {
+                "arabic": "ث",
+                "correct": false
+              },
+              {
+                "arabic": "ف",
+                "correct": false
+              },
+              {
+                "arabic": "ج",
+                "correct": false
+              },
+              {
+                "arabic": "ق",
+                "correct": true
+              }
+            ],
+            "position": 11
+          },
+          {
+            "key": "sound-fa",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which sound does this letter make?",
+              "arabic": "ف"
+            },
+            "explanation": "Fā sounds like \"f\", as in \"fish\".",
+            "skills": [
+              "letter:fa"
+            ],
+            "options": [
+              {
+                "label": "\"f\", as in \"fish\"",
+                "correct": true
+              },
+              {
+                "label": "a breathy \"h\" from the throat",
+                "correct": false
+              },
+              {
+                "label": "\"th\", as in \"this\"",
+                "correct": false
+              },
+              {
+                "label": "a heavy \"d\"",
+                "correct": false
+              }
+            ],
+            "position": 12
+          },
+          {
+            "key": "sound-lam",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which sound does this letter make?",
+              "arabic": "ل"
+            },
+            "explanation": "Lām sounds like \"l\", as in \"lamp\".",
+            "skills": [
+              "letter:lam"
+            ],
+            "options": [
+              {
+                "label": "a heavy \"d\"",
+                "correct": false
+              },
+              {
+                "label": "like a French \"r\"",
+                "correct": false
+              },
+              {
+                "label": "\"th\", as in \"this\"",
+                "correct": false
+              },
+              {
+                "label": "\"l\", as in \"lamp\"",
+                "correct": true
+              }
+            ],
+            "position": 13
+          },
+          {
+            "key": "match",
+            "type": "MATCH_PAIRS",
+            "prompt": {
+              "instruction": "Match each letter to its name"
+            },
+            "skills": [
+              "letter:fa",
+              "letter:qaf",
+              "letter:kaf",
+              "letter:lam"
+            ],
+            "options": [
+              {
+                "arabic": "ف",
+                "matchKey": "fa"
+              },
+              {
+                "arabic": "ك",
+                "matchKey": "kaf"
+              },
+              {
+                "arabic": "ل",
+                "matchKey": "lam"
+              },
+              {
+                "arabic": "ق",
+                "matchKey": "qaf"
+              },
+              {
+                "label": "Lām",
+                "matchKey": "lam"
+              },
+              {
+                "label": "Kāf",
+                "matchKey": "kaf"
+              },
+              {
+                "label": "Fā",
+                "matchKey": "fa"
+              },
+              {
+                "label": "Qāf",
+                "matchKey": "qaf"
+              }
+            ],
+            "position": 14
+          },
+          {
+            "key": "review-dhal",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Dhāl?"
+            },
+            "explanation": "Dhāl is ذ. One dot above.",
+            "skills": [
+              "letter:dhal"
+            ],
+            "options": [
+              {
+                "arabic": "د",
+                "correct": false
+              },
+              {
+                "arabic": "ت",
+                "correct": false
+              },
+              {
+                "arabic": "ف",
+                "correct": false
+              },
+              {
+                "arabic": "ذ",
+                "correct": true
+              }
+            ],
+            "position": 15
+          },
+          {
+            "key": "review-dha_heavy",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Ẓā?"
+            },
+            "explanation": "Ẓā is ظ. One dot above.",
+            "skills": [
+              "letter:dha_heavy"
+            ],
+            "options": [
+              {
+                "arabic": "ص",
+                "correct": false
+              },
+              {
+                "arabic": "ط",
+                "correct": false
+              },
+              {
+                "arabic": "ظ",
+                "correct": true
+              },
+              {
+                "arabic": "ف",
+                "correct": false
+              }
+            ],
+            "position": 16
+          }
+        ],
+        "source": "arabic-alphabet-standard"
+      },
+      {
+        "slug": "alphabet-7",
+        "position": 7,
+        "title": "Mīm to Yā",
+        "description": "م Mīm · ن Nūn · ه Hā · و Wāw · ي Yā",
+        "kind": "LESSON",
+        "difficulty": 1,
+        "xpReward": 10,
+        "exercises": [
+          {
+            "key": "teach-mim",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Mīm",
+              "arabic": "م",
+              "subtitle": "ميم · Mīm · sounds like \"m\", as in \"moon\"",
+              "body": "Like the \"m\" in \"moon\".",
+              "forms": {
+                "isolated": "م",
+                "initial": "مـ",
+                "medial": "ـمـ",
+                "final": "ـم"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:mim"
+            ],
+            "options": [],
+            "position": 1
+          },
+          {
+            "key": "name-mim",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "م"
+            },
+            "explanation": "This is Mīm (ميم). It sounds like \"m\", as in \"moon\".",
+            "skills": [
+              "letter:mim"
+            ],
+            "options": [
+              {
+                "label": "ʿAyn",
+                "correct": false
+              },
+              {
+                "label": "Mīm",
+                "correct": true
+              },
+              {
+                "label": "Jīm",
+                "correct": false
+              },
+              {
+                "label": "Rā",
+                "correct": false
+              }
+            ],
+            "position": 2
+          },
+          {
+            "key": "teach-nun",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Nūn",
+              "arabic": "ن",
+              "subtitle": "نون · Nūn · sounds like \"n\", as in \"noon\"",
+              "body": "Like the \"n\" in \"noon\".",
+              "forms": {
+                "isolated": "ن",
+                "initial": "نـ",
+                "medial": "ـنـ",
+                "final": "ـن"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:nun"
+            ],
+            "options": [],
+            "position": 3
+          },
+          {
+            "key": "name-nun",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ن"
+            },
+            "explanation": "This is Nūn (نون). It sounds like \"n\", as in \"noon\".",
+            "skills": [
+              "letter:nun"
+            ],
+            "options": [
+              {
+                "label": "Nūn",
+                "correct": true
+              },
+              {
+                "label": "Thā",
+                "correct": false
+              },
+              {
+                "label": "Tā",
+                "correct": false
+              },
+              {
+                "label": "Bā",
+                "correct": false
+              }
+            ],
+            "position": 4
+          },
+          {
+            "key": "teach-ha",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Hā",
+              "arabic": "ه",
+              "subtitle": "هاء · Hā · sounds like \"h\", as in \"house\"",
+              "body": "Like the \"h\" in \"house\": a light breath. Not the same as the heavier Ḥā.",
+              "forms": {
+                "isolated": "ه",
+                "initial": "هـ",
+                "medial": "ـهـ",
+                "final": "ـه"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:ha"
+            ],
+            "options": [],
+            "position": 5
+          },
+          {
+            "key": "name-ha",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ه"
+            },
+            "explanation": "This is Hā (هاء). It sounds like \"h\", as in \"house\".",
+            "skills": [
+              "letter:ha"
+            ],
+            "options": [
+              {
+                "label": "Dāl",
+                "correct": false
+              },
+              {
+                "label": "Hā",
+                "correct": true
+              },
+              {
+                "label": "Ḥā",
+                "correct": false
+              },
+              {
+                "label": "Ṣād",
+                "correct": false
+              }
+            ],
+            "position": 6
+          },
+          {
+            "key": "teach-waw",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Wāw",
+              "arabic": "و",
+              "subtitle": "واو · Wāw · sounds like \"w\", as in \"water\"",
+              "body": "Like the \"w\" in \"water\". It can also carry a long \"oo\" sound, which the vowel lessons cover.",
+              "forms": {
+                "isolated": "و",
+                "initial": "و",
+                "medial": "ـو",
+                "final": "ـو"
+              },
+              "note": "Wāw never joins to the letter after it."
+            },
+            "skills": [
+              "letter:waw"
+            ],
+            "options": [],
+            "position": 7
+          },
+          {
+            "key": "name-waw",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "و"
+            },
+            "explanation": "This is Wāw (واو). It sounds like \"w\", as in \"water\".",
+            "skills": [
+              "letter:waw"
+            ],
+            "options": [
+              {
+                "label": "Ghayn",
+                "correct": false
+              },
+              {
+                "label": "Wāw",
+                "correct": true
+              },
+              {
+                "label": "Zāy",
+                "correct": false
+              },
+              {
+                "label": "Rā",
+                "correct": false
+              }
+            ],
+            "position": 8
+          },
+          {
+            "key": "teach-ya",
+            "type": "TEACH",
+            "prompt": {
+              "title": "Meet Yā",
+              "arabic": "ي",
+              "subtitle": "ياء · Yā · sounds like \"y\", as in \"yes\"",
+              "body": "Like the \"y\" in \"yes\". It can also carry a long \"ee\" sound, which the vowel lessons cover.",
+              "forms": {
+                "isolated": "ي",
+                "initial": "يـ",
+                "medial": "ـيـ",
+                "final": "ـي"
+              },
+              "note": null
+            },
+            "skills": [
+              "letter:ya"
+            ],
+            "options": [],
+            "position": 9
+          },
+          {
+            "key": "name-ya",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ي"
+            },
+            "explanation": "This is Yā (ياء). It sounds like \"y\", as in \"yes\".",
+            "skills": [
+              "letter:ya"
+            ],
+            "options": [
+              {
+                "label": "Tā",
+                "correct": false
+              },
+              {
+                "label": "Yā",
+                "correct": true
+              },
+              {
+                "label": "Thā",
+                "correct": false
+              },
+              {
+                "label": "Bā",
+                "correct": false
+              }
+            ],
+            "position": 10
+          },
+          {
+            "key": "find-mim",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Mīm?"
+            },
+            "explanation": "Mīm is م.",
+            "skills": [
+              "letter:mim"
+            ],
+            "options": [
+              {
+                "arabic": "ظ",
+                "correct": false
+              },
+              {
+                "arabic": "م",
+                "correct": true
+              },
+              {
+                "arabic": "ز",
+                "correct": false
+              },
+              {
+                "arabic": "د",
+                "correct": false
+              }
+            ],
+            "position": 11
+          },
+          {
+            "key": "find-nun",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Nūn?"
+            },
+            "explanation": "Nūn is ن. One dot above, in a deeper bowl.",
+            "skills": [
+              "letter:nun"
+            ],
+            "options": [
+              {
+                "arabic": "ث",
+                "correct": false
+              },
+              {
+                "arabic": "ب",
+                "correct": false
+              },
+              {
+                "arabic": "ن",
+                "correct": true
+              },
+              {
+                "arabic": "ت",
+                "correct": false
+              }
+            ],
+            "position": 12
+          },
+          {
+            "key": "sound-waw",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which sound does this letter make?",
+              "arabic": "و"
+            },
+            "explanation": "Wāw sounds like \"w\", as in \"water\".",
+            "skills": [
+              "letter:waw"
+            ],
+            "options": [
+              {
+                "label": "\"m\", as in \"moon\"",
+                "correct": false
+              },
+              {
+                "label": "\"w\", as in \"water\"",
+                "correct": true
+              },
+              {
+                "label": "\"b\", as in \"bed\"",
+                "correct": false
+              },
+              {
+                "label": "a heavy \"th\", as in \"this\"",
+                "correct": false
+              }
+            ],
+            "position": 13
+          },
+          {
+            "key": "sound-nun",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which sound does this letter make?",
+              "arabic": "ن"
+            },
+            "explanation": "Nūn sounds like \"n\", as in \"noon\".",
+            "skills": [
+              "letter:nun"
+            ],
+            "options": [
+              {
+                "label": "\"z\", as in \"zoo\"",
+                "correct": false
+              },
+              {
+                "label": "\"t\", as in \"tea\"",
+                "correct": false
+              },
+              {
+                "label": "\"l\", as in \"lamp\"",
+                "correct": false
+              },
+              {
+                "label": "\"n\", as in \"noon\"",
+                "correct": true
+              }
+            ],
+            "position": 14
+          },
+          {
+            "key": "match",
+            "type": "MATCH_PAIRS",
+            "prompt": {
+              "instruction": "Match each letter to its name"
+            },
+            "skills": [
+              "letter:mim",
+              "letter:nun",
+              "letter:ha",
+              "letter:waw"
+            ],
+            "options": [
+              {
+                "arabic": "م",
+                "matchKey": "mim"
+              },
+              {
+                "arabic": "ن",
+                "matchKey": "nun"
+              },
+              {
+                "arabic": "ه",
+                "matchKey": "ha"
+              },
+              {
+                "arabic": "و",
+                "matchKey": "waw"
+              },
+              {
+                "label": "Hā",
+                "matchKey": "ha"
+              },
+              {
+                "label": "Wāw",
+                "matchKey": "waw"
+              },
+              {
+                "label": "Nūn",
+                "matchKey": "nun"
+              },
+              {
+                "label": "Mīm",
+                "matchKey": "mim"
+              }
+            ],
+            "position": 15
+          },
+          {
+            "key": "review-sin",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Sīn?"
+            },
+            "explanation": "Sīn is س. No dots.",
+            "skills": [
+              "letter:sin"
+            ],
+            "options": [
+              {
+                "arabic": "ل",
+                "correct": false
+              },
+              {
+                "arabic": "ش",
+                "correct": false
+              },
+              {
+                "arabic": "س",
+                "correct": true
+              },
+              {
+                "arabic": "ه",
+                "correct": false
+              }
+            ],
+            "position": 16
+          },
+          {
+            "key": "review-ra",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Rā?"
+            },
+            "explanation": "Rā is ر. No dot.",
+            "skills": [
+              "letter:ra"
+            ],
+            "options": [
+              {
+                "arabic": "ز",
+                "correct": false
+              },
+              {
+                "arabic": "و",
+                "correct": false
+              },
+              {
+                "arabic": "ر",
+                "correct": true
+              },
+              {
+                "arabic": "ن",
+                "correct": false
+              }
+            ],
+            "position": 17
+          }
+        ],
+        "source": "arabic-alphabet-standard"
+      },
+      {
+        "slug": "alphabet-checkpoint",
+        "position": 8,
+        "title": "Alphabet checkpoint",
+        "description": "All 28 letters, with the ones that look alike",
+        "kind": "CHECKPOINT",
+        "difficulty": 2,
+        "xpReward": 20,
+        "exercises": [
+          {
+            "key": "check-find-ghayn",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Ghayn?"
+            },
+            "explanation": "Ghayn is غ. One dot above.",
+            "skills": [
+              "letter:ghayn"
+            ],
+            "options": [
+              {
+                "arabic": "ف",
+                "correct": false
+              },
+              {
+                "arabic": "غ",
+                "correct": true
+              },
+              {
+                "arabic": "ل",
+                "correct": false
+              },
+              {
+                "arabic": "ع",
+                "correct": false
+              }
+            ],
+            "position": 1
+          },
+          {
+            "key": "check-find-kha",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Khā?"
+            },
+            "explanation": "Khā is خ. One dot above.",
+            "skills": [
+              "letter:kha"
+            ],
+            "options": [
+              {
+                "arabic": "ل",
+                "correct": false
+              },
+              {
+                "arabic": "خ",
+                "correct": true
+              },
+              {
+                "arabic": "ج",
+                "correct": false
+              },
+              {
+                "arabic": "ح",
+                "correct": false
+              }
+            ],
+            "position": 2
+          },
+          {
+            "key": "check-find-dad",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Ḍād?"
+            },
+            "explanation": "Ḍād is ض. One dot above.",
+            "skills": [
+              "letter:dad"
+            ],
+            "options": [
+              {
+                "arabic": "ن",
+                "correct": false
+              },
+              {
+                "arabic": "ص",
+                "correct": false
+              },
+              {
+                "arabic": "ط",
+                "correct": false
+              },
+              {
+                "arabic": "ض",
+                "correct": true
+              }
+            ],
+            "position": 3
+          },
+          {
+            "key": "check-find-qaf",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Qāf?"
+            },
+            "explanation": "Qāf is ق. Two dots above.",
+            "skills": [
+              "letter:qaf"
+            ],
+            "options": [
+              {
+                "arabic": "ف",
+                "correct": false
+              },
+              {
+                "arabic": "ب",
+                "correct": false
+              },
+              {
+                "arabic": "ق",
+                "correct": true
+              },
+              {
+                "arabic": "ل",
+                "correct": false
+              }
+            ],
+            "position": 4
+          },
+          {
+            "key": "check-find-tha",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Thā?"
+            },
+            "explanation": "Thā is ث. Three dots above.",
+            "skills": [
+              "letter:tha"
+            ],
+            "options": [
+              {
+                "arabic": "ن",
+                "correct": false
+              },
+              {
+                "arabic": "ب",
+                "correct": false
+              },
+              {
+                "arabic": "ت",
+                "correct": false
+              },
+              {
+                "arabic": "ث",
+                "correct": true
+              }
+            ],
+            "position": 5
+          },
+          {
+            "key": "check-find-dhal",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "Which one is Dhāl?"
+            },
+            "explanation": "Dhāl is ذ. One dot above.",
+            "skills": [
+              "letter:dhal"
+            ],
+            "options": [
+              {
+                "arabic": "ح",
+                "correct": false
+              },
+              {
+                "arabic": "ذ",
+                "correct": true
+              },
+              {
+                "arabic": "ج",
+                "correct": false
+              },
+              {
+                "arabic": "د",
+                "correct": false
+              }
+            ],
+            "position": 6
+          },
+          {
+            "key": "check-name-ha_heavy",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ح"
+            },
+            "explanation": "This is Ḥā (حاء). It sounds like a breathy \"h\" from the throat.",
+            "skills": [
+              "letter:ha_heavy"
+            ],
+            "options": [
+              {
+                "label": "Hā",
+                "correct": false
+              },
+              {
+                "label": "Jīm",
+                "correct": false
+              },
+              {
+                "label": "Ḥā",
+                "correct": true
+              },
+              {
+                "label": "Khā",
+                "correct": false
+              }
+            ],
+            "position": 7
+          },
+          {
+            "key": "check-name-ha",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ه"
+            },
+            "explanation": "This is Hā (هاء). It sounds like \"h\", as in \"house\".",
+            "skills": [
+              "letter:ha"
+            ],
+            "options": [
+              {
+                "label": "Mīm",
+                "correct": false
+              },
+              {
+                "label": "Hā",
+                "correct": true
+              },
+              {
+                "label": "Tā",
+                "correct": false
+              },
+              {
+                "label": "Ḥā",
+                "correct": false
+              }
+            ],
+            "position": 8
+          },
+          {
+            "key": "check-name-ayn",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ع"
+            },
+            "explanation": "This is ʿAyn (عين). It sounds like a voiced sound from the throat.",
+            "skills": [
+              "letter:ayn"
+            ],
+            "options": [
+              {
+                "label": "Ṣād",
+                "correct": false
+              },
+              {
+                "label": "Fā",
+                "correct": false
+              },
+              {
+                "label": "ʿAyn",
+                "correct": true
+              },
+              {
+                "label": "Ghayn",
+                "correct": false
+              }
+            ],
+            "position": 9
+          },
+          {
+            "key": "check-name-sad",
+            "type": "MULTIPLE_CHOICE",
+            "prompt": {
+              "instruction": "What is this letter called?",
+              "arabic": "ص"
+            },
+            "explanation": "This is Ṣād (صاد). It sounds like a heavy \"s\".",
+            "skills": [
+              "letter:sad"
+            ],
+            "options": [
+              {
+                "label": "Lām",
+                "correct": false
+              },
+              {
+                "label": "Ṣād",
+                "correct": true
+              },
+              {
+                "label": "Ḍād",
+                "correct": false
+              },
+              {
+                "label": "Rā",
+                "correct": false
+              }
+            ],
+            "position": 10
+          },
+          {
+            "key": "check-match",
+            "type": "MATCH_PAIRS",
+            "prompt": {
+              "instruction": "Match each letter to its name"
+            },
+            "skills": [
+              "letter:jim",
+              "letter:ra",
+              "letter:mim",
+              "letter:ya"
+            ],
+            "options": [
+              {
+                "arabic": "ر",
+                "matchKey": "ra"
+              },
+              {
+                "arabic": "ج",
+                "matchKey": "jim"
+              },
+              {
+                "arabic": "م",
+                "matchKey": "mim"
+              },
+              {
+                "arabic": "ي",
+                "matchKey": "ya"
+              },
+              {
+                "label": "Rā",
+                "matchKey": "ra"
+              },
+              {
+                "label": "Yā",
+                "matchKey": "ya"
+              },
+              {
+                "label": "Mīm",
+                "matchKey": "mim"
+              },
+              {
+                "label": "Jīm",
+                "matchKey": "jim"
+              }
+            ],
+            "position": 11
+          },
+          {
+            "key": "check-order",
+            "type": "ARRANGE",
+            "prompt": {
+              "instruction": "Put these letters in alphabetical order, starting from the right",
+              "direction": "rtl"
+            },
+            "explanation": "In order: ا Alif, ب Bā, ت Tā, ث Thā, ج Jīm.",
+            "skills": [
+              "letter:alif",
+              "letter:ba",
+              "letter:ta",
+              "letter:tha",
+              "letter:jim"
+            ],
+            "options": [
+              {
+                "arabic": "ث",
+                "matchKey": "3"
+              },
+              {
+                "arabic": "ب",
+                "matchKey": "1"
+              },
+              {
+                "arabic": "ج",
+                "matchKey": "4"
+              },
+              {
+                "arabic": "ا",
+                "matchKey": "0"
+              },
+              {
+                "arabic": "ت",
+                "matchKey": "2"
+              }
+            ],
+            "position": 12
+          }
+        ],
+        "source": "arabic-alphabet-standard"
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "code": "FIRST_LESSON",
+      "title": "First lesson",
+      "description": "You finished your first lesson. Every journey starts with a first step.",
+      "icon": "flag",
+      "criteriaType": "LESSONS_COMPLETED",
+      "threshold": 1,
+      "criteriaRef": null,
+      "position": 1
+    },
+    {
+      "code": "ALPHABET_EXPLORER",
+      "title": "Arabic alphabet explorer",
+      "description": "You completed every lesson in the Arabic alphabet unit.",
+      "icon": "award",
+      "criteriaType": "UNIT_COMPLETED",
+      "threshold": 1,
+      "criteriaRef": "arabic-alphabet",
+      "position": 2
+    },
+    {
+      "code": "PERFECT_LESSON",
+      "title": "Careful learner",
+      "description": "A lesson with no mistakes.",
+      "icon": "check-circle",
+      "criteriaType": "PERFECT_LESSONS",
+      "threshold": 1,
+      "criteriaRef": null,
+      "position": 3
+    },
+    {
+      "code": "STREAK_3",
+      "title": "Three days in a row",
+      "description": "You learned on three days in a row.",
+      "icon": "zap",
+      "criteriaType": "STREAK_DAYS",
+      "threshold": 3,
+      "criteriaRef": null,
+      "position": 4
+    },
+    {
+      "code": "STREAK_7",
+      "title": "Seven-day streak",
+      "description": "You learned every day for a week.",
+      "icon": "zap",
+      "criteriaType": "STREAK_DAYS",
+      "threshold": 7,
+      "criteriaRef": null,
+      "position": 5
+    },
+    {
+      "code": "STREAK_30",
+      "title": "Thirty-day streak",
+      "description": "A month of learning, every single day.",
+      "icon": "sun",
+      "criteriaType": "STREAK_DAYS",
+      "threshold": 30,
+      "criteriaRef": null,
+      "position": 6
+    },
+    {
+      "code": "XP_100",
+      "title": "100 XP",
+      "description": "You have earned 100 XP.",
+      "icon": "star",
+      "criteriaType": "TOTAL_XP",
+      "threshold": 100,
+      "criteriaRef": null,
+      "position": 7
+    },
+    {
+      "code": "XP_500",
+      "title": "500 XP",
+      "description": "You have earned 500 XP.",
+      "icon": "star",
+      "criteriaType": "TOTAL_XP",
+      "threshold": 500,
+      "criteriaRef": null,
+      "position": 8
+    },
+    {
+      "code": "PRACTICE_5",
+      "title": "Steady reviser",
+      "description": "You finished five practice sessions.",
+      "icon": "refresh-cw",
+      "criteriaType": "PRACTICE_SESSIONS",
+      "threshold": 5,
+      "criteriaRef": null,
+      "position": 9
+    },
+    {
+      "code": "FIRST_SURAH",
+      "title": "First surah completed",
+      "description": "You studied every verse of your first surah.",
+      "icon": "book-open",
+      "criteriaType": "SURAHS_COMPLETED",
+      "threshold": 1,
+      "criteriaRef": null,
+      "position": 10
+    },
+    {
+      "code": "WORDS_100",
+      "title": "100 Quranic words learned",
+      "description": "You know 100 words from the Quran.",
+      "icon": "book",
+      "criteriaType": "WORDS_LEARNED",
+      "threshold": 100,
+      "criteriaRef": null,
+      "position": 11
+    },
+    {
+      "code": "RECITATION_CHAMPION",
+      "title": "Recitation practice champion",
+      "description": "You practised your recitation 50 times.",
+      "icon": "mic",
+      "criteriaType": "RECITATION_PRACTICES",
+      "threshold": 50,
+      "criteriaRef": null,
+      "position": 12
+    }
+  ]
+}
